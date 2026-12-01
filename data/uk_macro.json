@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T10:22:19.215797+00:00",
+  "generated_at": "2026-12-01T18:29:35.582411+00:00",
   "source": {
     "type": "excel_import",
     "file": "uk econ.xlsx",
@@ -11478,9 +11478,9 @@
         },
         {
           "date": "2026-11-01",
-          "value": 52.7,
-          "source_url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/954258b736314484b86d49afd6362e6a",
-          "release_type": "flash"
+          "value": 53.0,
+          "source_url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/a97de0368eb24384a9258ea14ed42516",
+          "release_type": "final"
         }
       ]
     },
