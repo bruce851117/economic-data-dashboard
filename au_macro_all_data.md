@@ -1,6 +1,6 @@
 # 澳洲總體資料 Debug 表
 
-更新時間：2026-11-26T10:44:10.348206+00:00
+更新時間：2026-12-01T19:03:36.224712+00:00
 
 > 色階用於快速檢查近期數值。多數指標數值越高越偏紅、越低越偏綠；消費信心則反向顯示。空白代表該期尚無資料。
 
@@ -84,9 +84,9 @@
     <tr>
       <td>零售</td>
       <td align="right"></td>
-      <td align="right"></td>
-      <td align="right" bgcolor="#63be7b">6.20</td>
-      <td align="right" bgcolor="#f86971">6.30</td>
+      <td align="right" bgcolor="#63be7b">5.30</td>
+      <td align="right" bgcolor="#f9848b">6.30</td>
+      <td align="right" bgcolor="#f86971">6.40</td>
     </tr>
     <tr>
       <th rowspan="4" align="center" valign="middle">調查</th>
@@ -173,13 +173,13 @@
 | 時薪YoY | OK | 0 | 0 | 2026-Q3 | 3.111387678904798 |  |
 | 預計離職 | OK | 0 | 0 | 2026-Q1 | 1310.8837533 |  |
 | 失業預期 | OK | 0 | 0 | 2026-11 | 144.4 |  |
-| CPI YoY | OK | 1 | 0 | 2026-10 | 5.0 |  |
-| Trimmed Mean YoY | OK | 1 | 14 | 2026-10 | 3.8 |  |
-| 零售 | OK | 0 | 0 | 2026-09 | 6.2 |  |
+| CPI YoY | OK | 0 | 0 | 2026-10 | 5.0 |  |
+| Trimmed Mean YoY | OK | 0 | 0 | 2026-10 | 3.8 |  |
+| 零售 | OK | 1 | 18 | 2026-10 | 5.3 |  |
 | NAB企業售價 | ERROR | 0 | 0 |  |  | RuntimeError: No latest NAB product prices value parsed from dynamically discovered official release |
 | 消費信心 | OK | 0 | 0 | 2026-11 | 78.2 |  |
-| 製造業PMI | OK | 1 | 0 | 2026-11 | 48.7 |  |
-| 服務業PMI | OK | 1 | 0 | 2026-11 | 46.2 |  |
+| 製造業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia manufacturing flash PMI from the newest three releases |
+| 服務業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia services flash PMI from the newest three releases |
 | GDP YoY | OK | 0 | 0 | 2026-Q2 | 2.298880639850265 |  |
 | GDP私人消費YoY | OK | 0 | 0 | 2026-Q2 | 1.8645731108930308 |  |
 | GDP投資YoY | OK | 0 | 0 | 2026-Q2 | 2.204651162790694 |  |
@@ -189,14 +189,14 @@
 | 就業新增-兼職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 勞參率 | OK | 0 | 0 | 2026-10 | 66.5853826 |  |
 | 工時 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
-| Indeed職缺 | OK | 1 | 2 | 2026-11 | 156.55 |  |
-| 家戶消費-Goods | OK | 0 | 0 | 2026-09 | 6.7 |  |
-| 家戶消費-Services | OK | 0 | 0 | 2026-09 | 6.8 |  |
-| 資本支出_住房 | OK | 1 | 46 | 2026-Q3 | 1.7121771217712078 |  |
-| 資本支出 設備廠房 | OK | 1 | 46 | 2026-Q3 | 23.12381834317243 |  |
-| Building Approvals YoY | OK | 0 | 0 | 2026-09 | -1.6905490259217504 |  |
-| Housing Credit月增率 房屋持有人 | OK | 0 | 0 | 2026-09 | 0.5 |  |
-| Housing Credit月增率 投資人 | OK | 0 | 0 | 2026-09 | 0.2 |  |
+| Indeed職缺 | OK | 0 | 0 | 2026-11 | 156.55 |  |
+| 家戶消費-Goods | OK | 1 | 33 | 2026-10 | 5.1 |  |
+| 家戶消費-Services | OK | 1 | 131 | 2026-10 | 5.8 |  |
+| 資本支出_住房 | OK | 0 | 0 | 2026-Q3 | 1.7121771217712078 |  |
+| 資本支出 設備廠房 | OK | 0 | 0 | 2026-Q3 | 23.12381834317243 |  |
+| Building Approvals YoY | OK | 1 | 14 | 2026-10 | -0.6240426618256079 |  |
+| Housing Credit月增率 房屋持有人 | OK | 1 | 1 | 2026-10 | 0.4 |  |
+| Housing Credit月增率 投資人 | OK | 1 | 2 | 2026-10 | 0.3 |  |
 | 房租季增率 | OK | 0 | 0 | 2026-Q3 | 1.0 |  |
 | Income | OK | 0 | 0 | 2026-Q2 | 632476.0 |  |
 | 利息支出等 | OK | 0 | 0 | 2026-Q2 | 42531.0 |  |
