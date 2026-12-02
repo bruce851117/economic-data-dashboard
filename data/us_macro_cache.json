@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T04:46:18.840719+00:00",
+  "updated_at_utc": "2026-12-02T12:29:57.225259+00:00",
   "series": {
     "就業-就業（人數，千人）|非農": {
       "2023-01": 154776.0,
@@ -3313,7 +3313,8 @@
       "2026-06": 7182.0,
       "2026-07": 7335.0,
       "2026-08": 7190.0,
-      "2026-09": 7523.0
+      "2026-09": 7525.0,
+      "2026-10": 7739.0
     },
     "就業-職缺|Quit Rate": {
       "2023-01": 2.5,
@@ -3360,7 +3361,8 @@
       "2026-06": 2.0,
       "2026-07": 1.9,
       "2026-08": 1.9,
-      "2026-09": 2.1
+      "2026-09": 2.2,
+      "2026-10": 2.1
     },
     "就業-職缺|Layoff Rate": {
       "2023-01": 1.1,
@@ -3407,7 +3409,8 @@
       "2026-06": 1.1,
       "2026-07": 1.1,
       "2026-08": 1.1,
-      "2026-09": 1.0
+      "2026-09": 1.0,
+      "2026-10": 1.0
     },
     "就業-職缺|職缺/失業人口": {
       "2023-01": 1.7882149,
@@ -3453,7 +3456,8 @@
       "2026-06": 1.0124048,
       "2026-07": 1.0605842,
       "2026-08": 1.0226141,
-      "2026-09": 1.058236
+      "2026-09": 1.0585174,
+      "2026-10": 1.0949349
     },
     "就業-薪水|時薪 MoM%": {
       "2023-02": 0.394,
@@ -9891,7 +9895,8 @@
       "2026-07": 52.8,
       "2026-08": 51.2,
       "2026-09": 52.7,
-      "2026-10": 52.4
+      "2026-10": 52.4,
+      "2026-11": 54.2
     },
     "物價|ISM製造價格": {
       "2026-01": 59.0,
@@ -9903,7 +9908,8 @@
       "2026-07": 71.1,
       "2026-08": 71.1,
       "2026-09": 77.9,
-      "2026-10": 75.2
+      "2026-10": 75.2,
+      "2026-11": 70.2
     },
     "物價|ISM服務價格": {
       "2026-01": 66.6,
@@ -9927,7 +9933,8 @@
       "2026-07": 55.6,
       "2026-08": 54.6,
       "2026-09": 54.5,
-      "2026-10": 55.5
+      "2026-10": 55.5,
+      "2026-11": 55.4
     },
     "企業調查|ISM服務": {
       "2026-01": 53.8,
@@ -10653,8 +10660,7 @@
   },
   "errors": [
     "Atlanta Fed: 404 Client Error: Not Found for url: https://www.atlantafed.org/error",
-    "ADP: ADP Pay Insights ZIP could not be parsed; https://payinsights.adp.com/artifacts/us_wage/20261201/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261130/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261129/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261128/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261127/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261126/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261125/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261124/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261123/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261122/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261121/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261120/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261119/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261118/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261117/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html)",
-    "NFIB SBET REST API: HTTPSConnectionPool(host='api.nfib-sbet.org', port=443): Read timed out. (read timeout=120)",
+    "ADP: ADP Pay Insights ZIP could not be parsed; https://payinsights.adp.com/artifacts/us_wage/20261202/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261201/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261130/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261129/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261128/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261127/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261126/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261125/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261124/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261123/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261122/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261121/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261120/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261119/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261118/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html)",
     "NY Fed SCE: NY Fed workbook missing sheets: Five-year ahead Infl Exp"
   ]
 }
