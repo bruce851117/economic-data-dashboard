@@ -1,6 +1,6 @@
 # 澳洲總體資料 Debug 表
 
-更新時間：2026-12-01T19:03:36.224712+00:00
+更新時間：2026-12-06T10:12:51.621666+00:00
 
 > 色階用於快速檢查近期數值。多數指標數值越高越偏紅、越低越偏綠；消費信心則反向顯示。空白代表該期尚無資料。
 
@@ -127,34 +127,34 @@
     <tr>
       <th style="min-width:60px"></th>
       <th style="min-width:180px"></th>
+      <th align="center" style="min-width:90px">2026/9/30</th>
       <th align="center" style="min-width:90px">2026/6/30</th>
       <th align="center" style="min-width:90px">2026/3/31</th>
       <th align="center" style="min-width:90px">2025/12/31</th>
-      <th align="center" style="min-width:90px">2025/9/30</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <th rowspan="3" align="center" valign="middle">GDP</th>
       <td>GDP</td>
-      <td align="right" bgcolor="#f6fbf8">2.30</td>
-      <td align="right" bgcolor="#fba3a8">2.51</td>
-      <td align="right" bgcolor="#f86971">2.63</td>
-      <td align="right" bgcolor="#63be7b">2.00</td>
+      <td align="right" bgcolor="#fee9ea">2.33</td>
+      <td align="right" bgcolor="#63be7b">2.11</td>
+      <td align="right" bgcolor="#f86971">2.50</td>
+      <td align="right" bgcolor="#b8e1c3">2.22</td>
     </tr>
     <tr>
       <td>GDP 私人消費</td>
-      <td align="right" bgcolor="#73c589">1.86</td>
-      <td align="right" bgcolor="#93d2a4">2.46</td>
-      <td align="right" bgcolor="#63be7b">1.56</td>
-      <td align="right" bgcolor="#f86971">7.40</td>
+      <td align="right" bgcolor="#63be7b">2.19</td>
+      <td align="right" bgcolor="#fef0f1">2.41</td>
+      <td align="right" bgcolor="#fcc0c3">2.47</td>
+      <td align="right" bgcolor="#f86971">2.59</td>
     </tr>
     <tr>
       <td>GDP投資</td>
-      <td align="right" bgcolor="#63be7b">2.20</td>
-      <td align="right" bgcolor="#f5fbf6">6.50</td>
-      <td align="right" bgcolor="#f86971">11.40</td>
-      <td align="right" bgcolor="#e8f5ec">6.13</td>
+      <td align="right" bgcolor="#63be7b">-12.85</td>
+      <td align="right" bgcolor="#fddedf">1.87</td>
+      <td align="right" bgcolor="#fba4a9">6.49</td>
+      <td align="right" bgcolor="#f86971">11.23</td>
     </tr>
   </tbody>
 </table>
@@ -175,33 +175,33 @@
 | 失業預期 | OK | 0 | 0 | 2026-11 | 144.4 |  |
 | CPI YoY | OK | 0 | 0 | 2026-10 | 5.0 |  |
 | Trimmed Mean YoY | OK | 0 | 0 | 2026-10 | 3.8 |  |
-| 零售 | OK | 1 | 18 | 2026-10 | 5.3 |  |
+| 零售 | OK | 0 | 0 | 2026-10 | 5.3 |  |
 | NAB企業售價 | ERROR | 0 | 0 |  |  | RuntimeError: No latest NAB product prices value parsed from dynamically discovered official release |
 | 消費信心 | OK | 0 | 0 | 2026-11 | 78.2 |  |
 | 製造業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia manufacturing flash PMI from the newest three releases |
 | 服務業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia services flash PMI from the newest three releases |
-| GDP YoY | OK | 0 | 0 | 2026-Q2 | 2.298880639850265 |  |
-| GDP私人消費YoY | OK | 0 | 0 | 2026-Q2 | 1.8645731108930308 |  |
-| GDP投資YoY | OK | 0 | 0 | 2026-Q2 | 2.204651162790694 |  |
+| GDP YoY | OK | 1 | 6 | 2026-Q3 | 2.3318299042274004 |  |
+| GDP私人消費YoY | OK | 1 | 25 | 2026-Q3 | 2.185467069178104 |  |
+| GDP投資YoY | OK | 1 | 46 | 2026-Q3 | -12.849489368826383 |  |
 | 私人企業時薪ex bonus(季度) | OK | 0 | 0 | 2026-Q3 | 3.4 |  |
 | 政府時薪ex bonus(季度) | OK | 0 | 0 | 2026-Q3 | 3.9 |  |
 | 就業新增-全職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 就業新增-兼職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 勞參率 | OK | 0 | 0 | 2026-10 | 66.5853826 |  |
 | 工時 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
-| Indeed職缺 | OK | 0 | 0 | 2026-11 | 156.55 |  |
-| 家戶消費-Goods | OK | 1 | 33 | 2026-10 | 5.1 |  |
-| 家戶消費-Services | OK | 1 | 131 | 2026-10 | 5.8 |  |
+| Indeed職缺 | ERROR | 0 | 0 |  |  | HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/hiring-lab/job_postings_tracker/contents/AU/aggregate_job_postings_AU.csv?ref=master |
+| 家戶消費-Goods | OK | 0 | 0 | 2026-10 | 5.1 |  |
+| 家戶消費-Services | OK | 0 | 0 | 2026-10 | 5.8 |  |
 | 資本支出_住房 | OK | 0 | 0 | 2026-Q3 | 1.7121771217712078 |  |
 | 資本支出 設備廠房 | OK | 0 | 0 | 2026-Q3 | 23.12381834317243 |  |
-| Building Approvals YoY | OK | 1 | 14 | 2026-10 | -0.6240426618256079 |  |
-| Housing Credit月增率 房屋持有人 | OK | 1 | 1 | 2026-10 | 0.4 |  |
-| Housing Credit月增率 投資人 | OK | 1 | 2 | 2026-10 | 0.3 |  |
+| Building Approvals YoY | OK | 0 | 0 | 2026-10 | -0.6240426618256079 |  |
+| Housing Credit月增率 房屋持有人 | OK | 0 | 0 | 2026-10 | 0.4 |  |
+| Housing Credit月增率 投資人 | OK | 0 | 0 | 2026-10 | 0.3 |  |
 | 房租季增率 | OK | 0 | 0 | 2026-Q3 | 1.0 |  |
-| Income | OK | 0 | 0 | 2026-Q2 | 632476.0 |  |
-| 利息支出等 | OK | 0 | 0 | 2026-Q2 | 42531.0 |  |
-| 所得稅 保險 | OK | 0 | 0 | 2026-Q2 | 127816.0 |  |
-| DPI | OK | 0 | 0 | 2026-Q2 | 462107.0 |  |
-| 支出 | OK | 0 | 0 | 2026-Q2 | 386586.0 |  |
-| 購買固定資本 | OK | 0 | 0 | 2026-Q2 | 48443.0 |  |
-| Net Saving | OK | 0 | 0 | 2026-Q2 | 27078.0 |  |
+| Income | OK | 1 | 29 | 2026-Q3 | 644766.0 |  |
+| 利息支出等 | OK | 1 | 29 | 2026-Q3 | 44140.0 |  |
+| 所得稅 保險 | OK | 1 | 29 | 2026-Q3 | 133796.0 |  |
+| DPI | OK | 1 | 29 | 2026-Q3 | 466830.0 |  |
+| 支出 | OK | 1 | 46 | 2026-Q3 | 396196.0 |  |
+| 購買固定資本 | OK | 1 | 29 | 2026-Q3 | 48902.0 |  |
+| Net Saving | OK | 1 | 46 | 2026-Q3 | 21332.0 |  |
