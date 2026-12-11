@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:38:03.104416+00:00",
+  "generated_at": "2026-12-11T19:14:43.009078+00:00",
   "source": {
     "type": "excel_import",
     "file": "US_ECON.xlsx",
@@ -48179,6 +48179,10 @@
         {
           "date": "2026-09-01",
           "value": 2.564
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2.888
         }
       ],
       "source": "Bureau of Labor Statistics"
@@ -48750,6 +48754,10 @@
         {
           "date": "2026-09-01",
           "value": 0.735
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.695
         }
       ],
       "source": "Bureau of Labor Statistics"
@@ -49321,6 +49329,10 @@
         {
           "date": "2026-09-01",
           "value": 3.149
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.584
         }
       ],
       "source": "Bureau of Labor Statistics"
@@ -71771,6 +71783,10 @@
         {
           "date": "2026-11-28",
           "value": 181
+        },
+        {
+          "date": "2026-12-05",
+          "value": 193
         }
       ],
       "new": true
@@ -74265,7 +74281,11 @@
         },
         {
           "date": "2026-11-21",
-          "value": 1730
+          "value": 1712
+        },
+        {
+          "date": "2026-11-28",
+          "value": 1661
         }
       ],
       "new": true
