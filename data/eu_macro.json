@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:41:56.583267+00:00",
+  "generated_at": "2026-12-11T17:24:21.432886+00:00",
   "source": {
     "type": "official_source_update",
     "file": "eu_macro.json",
@@ -1367,6 +1367,12 @@
         {
           "date": "2026-10-01",
           "value": 1.7,
+          "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/011814145?lastNObservations=30",
+          "note": "INSEE Base 2025 official annual underlying inflation; idbank=011814145"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1.5,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/011814145?lastNObservations=30",
           "note": "INSEE Base 2025 official annual underlying inflation; idbank=011814145"
         }
@@ -8807,7 +8813,13 @@
         },
         {
           "date": "2026-09-01",
-          "value": 0.41972717733473885,
+          "value": 0.8394543546694555,
+          "source_url": "https://genesis.destatis.de/genesisWS/downloads/00/tables/42153-0001_00.csv",
+          "note": "YoY from GENESIS X13 calendar-adjusted production levels; all available months"
+        },
+        {
+          "date": "2026-10-01",
+          "value": -2.421052631578946,
           "source_url": "https://genesis.destatis.de/genesisWS/downloads/00/tables/42153-0001_00.csv",
           "note": "YoY from GENESIS X13 calendar-adjusted production levels; all available months"
         }
@@ -12787,7 +12799,7 @@
         },
         {
           "date": "2026-11-01",
-          "value": 46.6,
+          "value": 47.7,
           "source_url": "https://tradingeconomics.com/france/services-pmi",
           "status": "flash",
           "note": "public indicator page; underlying source explicitly S&P Global; flash",
