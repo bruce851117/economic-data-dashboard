@@ -4,7 +4,7 @@
     "sector": "manufacturing",
     "requested_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/december/",
     "status_code": 200,
-    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=4f3b09d2e3fcc0e391bc44a844355ecb835c223a7b4581b0c7bc5a79471a92057ac6a96f706c3e5768cd99670c48c64addd74da7dffc56d13eb82e999254d8ee3866cf5fd29f09a98e24fd972e91ffcabbf555ae1a93a1595fa4a014f1b7b58ecd9b123ce27bce2c6dceb3222eeb77df771288b471ccce2e612a9e6cfa25d9f6",
+    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=6eb9df5b5315fedeb240d81f8c60b5e2f2ee97a70ebb3290a7803a9c62bf719b281eb0d95b3d1e09c467a279d5d41b63baaad02ad4290af15db629e139e858abf0f75244ff0e7c14640e77604a9e424d4a57836386e5ff4e02d1dbe86b734eff4fbd3ed35e8713bccfed4f78d9b51a545d9626f5b6f2bcb3b7efc36f334670b6",
     "content_type": "text/html",
     "response_bytes": 922,
     "status": "failed",
@@ -78,7 +78,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/october/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 144365,
+    "response_bytes": 144367,
     "status": "parsed",
     "values": {
       "services_pmi": 54.5,
