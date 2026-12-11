@@ -1,6 +1,6 @@
 # 澳洲總體資料 Debug 表
 
-更新時間：2026-12-06T10:12:51.621666+00:00
+更新時間：2026-12-11T17:58:00.617102+00:00
 
 > 色階用於快速檢查近期數值。多數指標數值越高越偏紅、越低越偏綠；消費信心則反向顯示。空白代表該期尚無資料。
 
@@ -180,16 +180,16 @@
 | 消費信心 | OK | 0 | 0 | 2026-11 | 78.2 |  |
 | 製造業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia manufacturing flash PMI from the newest three releases |
 | 服務業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia services flash PMI from the newest three releases |
-| GDP YoY | OK | 1 | 6 | 2026-Q3 | 2.3318299042274004 |  |
-| GDP私人消費YoY | OK | 1 | 25 | 2026-Q3 | 2.185467069178104 |  |
-| GDP投資YoY | OK | 1 | 46 | 2026-Q3 | -12.849489368826383 |  |
+| GDP YoY | OK | 0 | 0 | 2026-Q3 | 2.3318299042274004 |  |
+| GDP私人消費YoY | OK | 0 | 0 | 2026-Q3 | 2.185467069178104 |  |
+| GDP投資YoY | OK | 0 | 0 | 2026-Q3 | -12.849489368826383 |  |
 | 私人企業時薪ex bonus(季度) | OK | 0 | 0 | 2026-Q3 | 3.4 |  |
 | 政府時薪ex bonus(季度) | OK | 0 | 0 | 2026-Q3 | 3.9 |  |
 | 就業新增-全職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 就業新增-兼職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 勞參率 | OK | 0 | 0 | 2026-10 | 66.5853826 |  |
 | 工時 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
-| Indeed職缺 | ERROR | 0 | 0 |  |  | HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/hiring-lab/job_postings_tracker/contents/AU/aggregate_job_postings_AU.csv?ref=master |
+| Indeed職缺 | OK | 0 | 0 | 2026-11 | 156.55 |  |
 | 家戶消費-Goods | OK | 0 | 0 | 2026-10 | 5.1 |  |
 | 家戶消費-Services | OK | 0 | 0 | 2026-10 | 5.8 |  |
 | 資本支出_住房 | OK | 0 | 0 | 2026-Q3 | 1.7121771217712078 |  |
@@ -198,10 +198,10 @@
 | Housing Credit月增率 房屋持有人 | OK | 0 | 0 | 2026-10 | 0.4 |  |
 | Housing Credit月增率 投資人 | OK | 0 | 0 | 2026-10 | 0.3 |  |
 | 房租季增率 | OK | 0 | 0 | 2026-Q3 | 1.0 |  |
-| Income | OK | 1 | 29 | 2026-Q3 | 644766.0 |  |
-| 利息支出等 | OK | 1 | 29 | 2026-Q3 | 44140.0 |  |
-| 所得稅 保險 | OK | 1 | 29 | 2026-Q3 | 133796.0 |  |
-| DPI | OK | 1 | 29 | 2026-Q3 | 466830.0 |  |
-| 支出 | OK | 1 | 46 | 2026-Q3 | 396196.0 |  |
-| 購買固定資本 | OK | 1 | 29 | 2026-Q3 | 48902.0 |  |
-| Net Saving | OK | 1 | 46 | 2026-Q3 | 21332.0 |  |
+| Income | OK | 0 | 0 | 2026-Q3 | 644766.0 |  |
+| 利息支出等 | OK | 0 | 0 | 2026-Q3 | 44140.0 |  |
+| 所得稅 保險 | OK | 0 | 0 | 2026-Q3 | 133796.0 |  |
+| DPI | OK | 0 | 0 | 2026-Q3 | 466830.0 |  |
+| 支出 | OK | 0 | 0 | 2026-Q3 | 396196.0 |  |
+| 購買固定資本 | OK | 0 | 0 | 2026-Q3 | 48902.0 |  |
+| Net Saving | OK | 0 | 0 | 2026-Q3 | 21332.0 |  |

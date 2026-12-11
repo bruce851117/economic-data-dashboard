@@ -1,7 +1,7 @@
 {
   "country": "Australia",
   "source_file": "au_econ.xlsx",
-  "generated_at": "2026-12-06T10:12:51.621666+00:00",
+  "generated_at": "2026-12-11T17:58:00.617102+00:00",
   "series": [
     {
       "id": "auempchg",
