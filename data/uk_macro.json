@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:48:29.932845+00:00",
+  "generated_at": "2026-12-11T17:32:41.034354+00:00",
   "source": {
     "type": "excel_import",
     "file": "uk econ.xlsx",
@@ -3435,6 +3435,12 @@
         {
           "date": "2026-09-01",
           "value": 0.2,
+          "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ecyx/mgdp",
+          "source_frequency": "monthly"
+        },
+        {
+          "date": "2026-10-01",
+          "value": 0.0,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ecyx/mgdp",
           "source_frequency": "monthly"
         }
