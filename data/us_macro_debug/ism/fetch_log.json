@@ -4,7 +4,7 @@
     "sector": "manufacturing",
     "requested_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/december/",
     "status_code": 200,
-    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=aa0737223ddc69ca89befefddd6b981a3df440bd017b94b37a55fca93278bef4f4051deaf930b82b35891a266c524cacb901e182eccbf3c58713bc985abc9ee8c00dc15ec966a1c10d9202bd241579e460e859a41e96740e1433adf6ea1c55a0a7ed4115c6e408de4ccb40a44fba64c00a988034468c09f6aa238310bb6066d1",
+    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=6df564700011e07261c9c3052606c74c1931fad27f3bde1cd8026b48010f5c349dd14d281ff4678476fc64390811ef63e25465a63d8dd29a9ded8ab3ecd9ceccb4c3be48ddd0e53385118913efa981efd9526ccaa52a01f27d68f41fa92e386a448b453d745a13c11c222ea294a3e6cf0c2cbd01978afb9379db3cd32e90a7d0",
     "content_type": "text/html",
     "response_bytes": 922,
     "status": "failed",
@@ -78,7 +78,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/october/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 144365,
+    "response_bytes": 144367,
     "status": "parsed",
     "values": {
       "services_pmi": 54.5,
@@ -154,7 +154,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/july/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 86439,
+    "response_bytes": 86437,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM Services PMI value not found"
