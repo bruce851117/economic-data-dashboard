@@ -1,6 +1,6 @@
 # 澳洲總體資料 Debug 表
 
-更新時間：2026-12-11T17:58:00.617102+00:00
+更新時間：2026-12-16T13:24:46.290472+00:00
 
 > 色階用於快速檢查近期數值。多數指標數值越高越偏紅、越低越偏綠；消費信心則反向顯示。空白代表該期尚無資料。
 
@@ -9,10 +9,10 @@
     <tr>
       <th style="min-width:60px"></th>
       <th style="min-width:180px"></th>
+      <th align="center" style="min-width:90px">2026/12/31</th>
       <th align="center" style="min-width:90px">2026/11/30</th>
       <th align="center" style="min-width:90px">2026/10/31</th>
       <th align="center" style="min-width:90px">2026/9/30</th>
-      <th align="center" style="min-width:90px">2026/8/31</th>
     </tr>
   </thead>
   <tbody>
@@ -20,37 +20,37 @@
       <th rowspan="7" align="center" valign="middle">就業</th>
       <td>就業新增</td>
       <td align="right"></td>
+      <td align="right"></td>
       <td align="right" bgcolor="#63be7b">-44</td>
-      <td align="right" bgcolor="#81cb95">-36</td>
-      <td align="right" bgcolor="#f86971">30</td>
+      <td align="right" bgcolor="#f86971">-36</td>
     </tr>
     <tr>
       <td>失業率</td>
       <td align="right"></td>
+      <td align="right"></td>
       <td align="right" bgcolor="#f86971">4.86</td>
-      <td align="right" bgcolor="#d7eedd">4.74</td>
-      <td align="right" bgcolor="#63be7b">4.67</td>
+      <td align="right" bgcolor="#63be7b">4.74</td>
     </tr>
     <tr>
       <td>職缺</td>
       <td align="right"></td>
       <td align="right"></td>
       <td align="right"></td>
-      <td align="right" bgcolor="#ffffff">325</td>
+      <td align="right"></td>
     </tr>
     <tr>
       <td>ANZ職缺廣告數</td>
       <td align="right"></td>
       <td align="right"></td>
-      <td align="right" bgcolor="#f86971">125</td>
-      <td align="right" bgcolor="#63be7b">123</td>
+      <td align="right"></td>
+      <td align="right" bgcolor="#ffffff">125</td>
     </tr>
     <tr>
       <td>時薪YoY</td>
       <td align="right"></td>
       <td align="right"></td>
-      <td align="right" bgcolor="#ffffff">3.11</td>
       <td align="right"></td>
+      <td align="right" bgcolor="#ffffff">3.11</td>
     </tr>
     <tr>
       <td>預計離職</td>
@@ -61,32 +61,32 @@
     </tr>
     <tr>
       <td>失業預期</td>
-      <td align="right" bgcolor="#f86971">144.4</td>
-      <td align="right" bgcolor="#fcb8bc">142.1</td>
-      <td align="right" bgcolor="#e8f5eb">139.4</td>
-      <td align="right" bgcolor="#63be7b">135.7</td>
+      <td align="right" bgcolor="#f86971">151.3</td>
+      <td align="right" bgcolor="#e6f5ea">144.4</td>
+      <td align="right" bgcolor="#aadbb7">142.1</td>
+      <td align="right" bgcolor="#63be7b">139.4</td>
     </tr>
     <tr>
       <th rowspan="3" align="center" valign="middle">通膨</th>
       <td>CPI</td>
       <td align="right"></td>
+      <td align="right"></td>
       <td align="right" bgcolor="#f86971">5.00</td>
-      <td align="right" bgcolor="#e0f2e5">4.40</td>
-      <td align="right" bgcolor="#63be7b">4.00</td>
+      <td align="right" bgcolor="#63be7b">4.40</td>
     </tr>
     <tr>
       <td>Trim mean</td>
       <td align="right"></td>
+      <td align="right"></td>
       <td align="right" bgcolor="#f86971">3.80</td>
-      <td align="right" bgcolor="#63be7b">3.60</td>
       <td align="right" bgcolor="#63be7b">3.60</td>
     </tr>
     <tr>
       <td>零售</td>
       <td align="right"></td>
+      <td align="right"></td>
       <td align="right" bgcolor="#63be7b">5.30</td>
-      <td align="right" bgcolor="#f9848b">6.30</td>
-      <td align="right" bgcolor="#f86971">6.40</td>
+      <td align="right" bgcolor="#f86971">6.30</td>
     </tr>
     <tr>
       <th rowspan="4" align="center" valign="middle">調查</th>
@@ -98,24 +98,24 @@
     </tr>
     <tr>
       <td>消費信心</td>
+      <td align="right" bgcolor="#90d1a1">83.50</td>
       <td align="right" bgcolor="#f86971">78.20</td>
-      <td align="right" bgcolor="#fba7ab">80.40</td>
-      <td align="right" bgcolor="#e6f5ea">84.40</td>
-      <td align="right" bgcolor="#63be7b">88.90</td>
+      <td align="right" bgcolor="#fdd3d6">80.40</td>
+      <td align="right" bgcolor="#63be7b">84.40</td>
     </tr>
     <tr>
       <td>PMI製造業</td>
-      <td align="right" bgcolor="#63be7b">48.7</td>
-      <td align="right" bgcolor="#c2e5cb">49.7</td>
-      <td align="right" bgcolor="#9cd6ab">49.3</td>
-      <td align="right" bgcolor="#f86971">52.0</td>
+      <td align="right" bgcolor="#63be7b">45.7</td>
+      <td align="right" bgcolor="#fcb4b8">48.7</td>
+      <td align="right" bgcolor="#f86971">49.7</td>
+      <td align="right" bgcolor="#f9878d">49.3</td>
     </tr>
     <tr>
       <td>PMI服務業</td>
-      <td align="right" bgcolor="#63be7b">46.2</td>
-      <td align="right" bgcolor="#aeddba">47.8</td>
-      <td align="right" bgcolor="#fbacb1">51.4</td>
-      <td align="right" bgcolor="#f86971">52.9</td>
+      <td align="right" bgcolor="#63be7b">42.4</td>
+      <td align="right" bgcolor="#e7f5ea">46.2</td>
+      <td align="right" bgcolor="#fee1e3">47.8</td>
+      <td align="right" bgcolor="#f86971">51.4</td>
     </tr>
   </tbody>
 </table>
@@ -172,14 +172,14 @@
 | ANZ職缺廣告 | OK | 0 | 0 | 2026-09 | 125.29980391886193 |  |
 | 時薪YoY | OK | 0 | 0 | 2026-Q3 | 3.111387678904798 |  |
 | 預計離職 | OK | 0 | 0 | 2026-Q1 | 1310.8837533 |  |
-| 失業預期 | OK | 0 | 0 | 2026-11 | 144.4 |  |
+| 失業預期 | OK | 1 | 0 | 2026-12 | 151.3 |  |
 | CPI YoY | OK | 0 | 0 | 2026-10 | 5.0 |  |
 | Trimmed Mean YoY | OK | 0 | 0 | 2026-10 | 3.8 |  |
 | 零售 | OK | 0 | 0 | 2026-10 | 5.3 |  |
 | NAB企業售價 | ERROR | 0 | 0 |  |  | RuntimeError: No latest NAB product prices value parsed from dynamically discovered official release |
-| 消費信心 | OK | 0 | 0 | 2026-11 | 78.2 |  |
-| 製造業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia manufacturing flash PMI from the newest three releases |
-| 服務業PMI | ERROR | 0 | 0 |  |  | RuntimeError: Fast PMI mode could not parse the latest Australia services flash PMI from the newest three releases |
+| 消費信心 | OK | 1 | 0 | 2026-12 | 83.5 |  |
+| 製造業PMI | OK | 1 | 0 | 2026-12 | 45.7 |  |
+| 服務業PMI | OK | 1 | 0 | 2026-12 | 42.4 |  |
 | GDP YoY | OK | 0 | 0 | 2026-Q3 | 2.3318299042274004 |  |
 | GDP私人消費YoY | OK | 0 | 0 | 2026-Q3 | 2.185467069178104 |  |
 | GDP投資YoY | OK | 0 | 0 | 2026-Q3 | -12.849489368826383 |  |
@@ -189,7 +189,7 @@
 | 就業新增-兼職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 勞參率 | OK | 0 | 0 | 2026-10 | 66.5853826 |  |
 | 工時 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
-| Indeed職缺 | OK | 0 | 0 | 2026-11 | 156.55 |  |
+| Indeed職缺 | OK | 1 | 11 | 2026-12 | 156.77 |  |
 | 家戶消費-Goods | OK | 0 | 0 | 2026-10 | 5.1 |  |
 | 家戶消費-Services | OK | 0 | 0 | 2026-10 | 5.8 |  |
 | 資本支出_住房 | OK | 0 | 0 | 2026-Q3 | 1.7121771217712078 |  |
