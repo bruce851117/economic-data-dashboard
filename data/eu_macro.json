@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:24:21.432886+00:00",
+  "generated_at": "2026-12-16T13:01:22.090671+00:00",
   "source": {
     "type": "official_source_update",
     "file": "eu_macro.json",
@@ -7444,14 +7444,14 @@
         },
         {
           "date": "2026-02-01",
-          "value": 1.1198208286674172,
+          "value": 1.0078387458006821,
           "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?format=JSON&lang=EN&geo=DE&indic_bt=VOL_SLS&unit=I21&s_adj=NSA&nace_r2=G47&sinceTimePeriod=2015-01",
           "status": "p",
           "note": "YoY calculated from Eurostat NSA volume-of-sales index, 2021=100"
         },
         {
           "date": "2026-03-01",
-          "value": 3.3663366336633693,
+          "value": 3.2673267326732702,
           "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?format=JSON&lang=EN&geo=DE&indic_bt=VOL_SLS&unit=I21&s_adj=NSA&nace_r2=G47&sinceTimePeriod=2015-01",
           "status": "p",
           "note": "YoY calculated from Eurostat NSA volume-of-sales index, 2021=100"
@@ -7472,7 +7472,7 @@
         },
         {
           "date": "2026-06-01",
-          "value": 5.7613168724279795,
+          "value": 5.65843621399178,
           "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?format=JSON&lang=EN&geo=DE&indic_bt=VOL_SLS&unit=I21&s_adj=NSA&nace_r2=G47&sinceTimePeriod=2015-01",
           "status": "p",
           "note": "YoY calculated from Eurostat NSA volume-of-sales index, 2021=100"
@@ -7486,21 +7486,21 @@
         },
         {
           "date": "2026-08-01",
-          "value": -0.31612223393046035,
+          "value": -0.42149631190727677,
           "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?format=JSON&lang=EN&geo=DE&indic_bt=VOL_SLS&unit=I21&s_adj=NSA&nace_r2=G47&sinceTimePeriod=2015-01",
           "status": "p",
           "note": "YoY calculated from Eurostat NSA volume-of-sales index, 2021=100"
         },
         {
           "date": "2026-09-01",
-          "value": -2.1516393442622905,
+          "value": -1.9467213114753967,
           "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?format=JSON&lang=EN&geo=DE&indic_bt=VOL_SLS&unit=I21&s_adj=NSA&nace_r2=G47&sinceTimePeriod=2015-01",
           "status": "p",
           "note": "YoY calculated from Eurostat NSA volume-of-sales index, 2021=100"
         },
         {
           "date": "2026-10-01",
-          "value": -2.023121387283233,
+          "value": -1.541425818882458,
           "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?format=JSON&lang=EN&geo=DE&indic_bt=VOL_SLS&unit=I21&s_adj=NSA&nace_r2=G47&sinceTimePeriod=2015-01",
           "status": "p",
           "note": "YoY calculated from Eurostat NSA volume-of-sales index, 2021=100"
@@ -11374,6 +11374,14 @@
           "status": "flash",
           "note": "matched UK-template label: Flash Germany Manufacturing PMI: 55.0",
           "release_type": "flash"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 52.1,
+          "source_url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/86b0e4221fb74747af822836d84cc2d3",
+          "status": "flash",
+          "note": "matched UK-template label: Flash Germany Manufacturing PMI: 52.1",
+          "release_type": "flash"
         }
       ]
     },
@@ -11568,6 +11576,14 @@
         {
           "date": "2026-11-01",
           "value": 47.9,
+          "source_url": "https://tradingeconomics.com/france/manufacturing-pmi",
+          "status": "flash",
+          "note": "public indicator page; underlying source explicitly S&P Global; flash",
+          "release_type": "flash"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 48.7,
           "source_url": "https://tradingeconomics.com/france/manufacturing-pmi",
           "status": "flash",
           "note": "public indicator page; underlying source explicitly S&P Global; flash",
@@ -12606,6 +12622,14 @@
           "status": "flash",
           "note": "matched UK-template label: Flash Germany Services PMI Business Activity Index: 54.0",
           "release_type": "flash"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 52.3,
+          "source_url": "https://www.pmi.spglobal.com/Public/Home/PressRelease/86b0e4221fb74747af822836d84cc2d3",
+          "status": "flash",
+          "note": "matched UK-template label: Flash Germany Services PMI Business Activity Index: 52.3",
+          "release_type": "flash"
         }
       ]
     },
@@ -12800,6 +12824,14 @@
         {
           "date": "2026-11-01",
           "value": 47.7,
+          "source_url": "https://tradingeconomics.com/france/services-pmi",
+          "status": "flash",
+          "note": "public indicator page; underlying source explicitly S&P Global; flash",
+          "release_type": "flash"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 45.9,
           "source_url": "https://tradingeconomics.com/france/services-pmi",
           "status": "flash",
           "note": "public indicator page; underlying source explicitly S&P Global; flash",
