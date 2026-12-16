@@ -1,6 +1,6 @@
 # 美國總體經濟數據：待確認項目
 
-> 更新時間：2026-12-16 06:59 UTC  
+> 更新時間：2026-12-16 22:13 UTC  
 > 其他已成功指標仍會在背景抓取、接受來源修訂並更新Cache，只是不顯示於本表。
 > Conference Board原始回應會保存至 `data/us_macro_debug/`，供後續判斷GitHub Actions實際收到的HTML。
 
@@ -18,29 +18,29 @@
 > 以下為API回傳的全部季調月銷售額（data_type_code=SM、seasonally_adj=yes）。
 > 控制組採用Census MARTS官方彙總代碼 `441X`（Auto and Other Motor Vehicle Dealers）。
 
-| category_code | Census分類名稱 | 2026/10/31 | 2026/09/30 | 2026/08/31 | 2026/07/31 | 2026/06/30 |
+| category_code | Census分類名稱 | 2026/11/30 | 2026/10/31 | 2026/09/30 | 2026/08/31 | 2026/07/31 |
 |---|---|---:|---:|---:|---:|---:|
-| 44000 | Retail Trade | 655299 | 653943 | 648652 | 639263 | 642793 |
-| 441 | Motor Vehicle and Parts Dealers | 136994 | 139228 | 139501 | 138578 | 140955 |
-| 441X | Auto and Other Motor Vehicle Dealers | 124905 | 127132 | 127459 | 126750 | 129255 |
-| 442 | Furniture and Home Furnishings Stores | 10685 | 10931 | 10555 | 10538 | 10571 |
-| 443 | Electronics and Appliance Stores | 7818 | 7816 | 7796 | 7646 | 7624 |
-| 444 | Building Material and Garden Equipment and Supplies Dealers | 44164 | 43959 | 44305 | 44233 | 44366 |
-| 445 | Food and Beverage Stores | 85057 | 85211 | 84709 | 84556 | 84687 |
-| 4451 | Grocery Stores | 77158 | 77293 | 76774 | 76589 | 76684 |
-| 446 | Health and Personal Care Stores | 40327 | 39738 | 39353 | 38777 | 38451 |
-| 447 | Gasoline Stations | 68608 | 67581 | 63781 | 61509 | 61634 |
-| 448 | Clothing and Clothing Accessories Stores | 26377 | 26575 | 26505 | 26327 | 25987 |
-| 44W72 | Retail Trade and Food Services, ex Auto and Gas | 542618 | 539828 | 537220 | 529828 | 530309 |
-| 44X72 | Retail Trade and Food Services, Total | 748220 | 746637 | 740502 | 729915 | 732898 |
-| 44Y72 | Retail Trade and Food Services, ex Auto | 611226 | 607409 | 601001 | 591337 | 591943 |
-| 44Z72 | Retail Trade and Food Services, ex Gas | 679612 | 679056 | 676721 | 668406 | 671264 |
-| 451 | Sporting Goods, Hobby, Musical Instrument, and Book Stores | 8670 | 8730 | 8734 | 8640 | 8680 |
-| 452 | General Merchandise Stores | 81828 | 81718 | 81825 | 81233 | 80870 |
-| 4522 | Census API未附標籤，請依category_code判斷 | 3972 | 3975 | 3933 | 3985 | 3959 |
-| 453 | Miscellaneous Store Retailers | 16539 | 15795 | 16288 | 15759 | 15756 |
-| 454 | Nonstore Retailers | 128232 | 126661 | 125300 | 121467 | 123212 |
-| 722 | Food Services and Drinking Places | 92921 | 92694 | 91850 | 90652 | 90105 |
+| 44000 | Retail Trade | 654679 | 655392 | 653746 | 648652 | 639263 |
+| 441 | Motor Vehicle and Parts Dealers | 137693 | 137724 | 139217 | 139501 | 138578 |
+| 441X | Auto and Other Motor Vehicle Dealers | 125530 | 125544 | 127069 | 127459 | 126750 |
+| 442 | Furniture and Home Furnishings Stores | 10770 | 10721 | 10952 | 10555 | 10538 |
+| 443 | Electronics and Appliance Stores | 7906 | 7820 | 7817 | 7796 | 7646 |
+| 444 | Building Material and Garden Equipment and Supplies Dealers | 44345 | 44399 | 43999 | 44305 | 44233 |
+| 445 | Food and Beverage Stores | 85857 | 85325 | 85313 | 84709 | 84556 |
+| 4451 | Grocery Stores | 77897 | 77370 | 77387 | 76774 | 76589 |
+| 446 | Health and Personal Care Stores | 40807 | 40399 | 39941 | 39353 | 38777 |
+| 447 | Gasoline Stations | 64667 | 68261 | 67001 | 63781 | 61509 |
+| 448 | Clothing and Clothing Accessories Stores | 26879 | 26402 | 26482 | 26505 | 26327 |
+| 44W72 | Retail Trade and Food Services, ex Auto and Gas | 546378 | 542708 | 540335 | 537220 | 529828 |
+| 44X72 | Retail Trade and Food Services, Total | 748738 | 748693 | 746553 | 740502 | 729915 |
+| 44Y72 | Retail Trade and Food Services, ex Auto | 611045 | 610969 | 607336 | 601001 | 591337 |
+| 44Z72 | Retail Trade and Food Services, ex Gas | 684071 | 680432 | 679552 | 676721 | 668406 |
+| 451 | Sporting Goods, Hobby, Musical Instrument, and Book Stores | 8971 | 8800 | 8791 | 8734 | 8640 |
+| 452 | General Merchandise Stores | 81852 | 81825 | 81765 | 81825 | 81233 |
+| 4522 | Census API未附標籤，請依category_code判斷 | 3993 | 3977 | 3979 | 3933 | 3985 |
+| 453 | Miscellaneous Store Retailers | 16009 | 15961 | 15757 | 16288 | 15759 |
+| 454 | Nonstore Retailers | 128923 | 127755 | 126711 | 125300 | 121467 |
+| 722 | Food Services and Drinking Places | 94059 | 93301 | 92807 | 91850 | 90652 |
 
 ## 更新警告
 
