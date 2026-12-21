@@ -1,7 +1,7 @@
 {
   "country": "Australia",
   "source_file": "au_econ.xlsx",
-  "generated_at": "2026-12-16T13:24:46.290472+00:00",
+  "generated_at": "2026-12-21T08:43:21.882942+00:00",
   "series": [
     {
       "id": "auempchg",
@@ -616,142 +616,148 @@
         },
         {
           "date": "2025-02-01",
-          "value": -78.55785834999915,
+          "value": -77.45219580999947,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-03-01",
-          "value": 32.697349010000835,
+          "value": 32.32078813999942,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-04-01",
-          "value": 101.94166194999889,
+          "value": 100.95423181000115,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-05-01",
-          "value": -11.356240780000007,
+          "value": -12.858691630000976,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-06-01",
-          "value": -27.991832149999027,
+          "value": -29.51799715999914,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-07-01",
-          "value": 45.22691427999962,
+          "value": 45.55652265000026,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-08-01",
-          "value": -9.31657488000019,
+          "value": -11.009003840001242,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-09-01",
-          "value": 15.500880479999978,
+          "value": 13.680153430001155,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-10-01",
-          "value": 40.599693070000285,
+          "value": 40.92788105999898,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-11-01",
-          "value": -46.82029994000004,
+          "value": -26.681613269998707,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2025-12-01",
-          "value": 56.144302400000015,
+          "value": 42.9429527100001,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-01-01",
-          "value": 33.52712685000006,
+          "value": 31.400428679999095,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-02-01",
-          "value": 20.105218400000012,
+          "value": 21.295548870000857,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-03-01",
-          "value": 20.791021600000022,
+          "value": 19.857934109999405,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-04-01",
-          "value": -42.06981113999973,
+          "value": -43.37040655000055,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-05-01",
-          "value": 34.40443328999936,
+          "value": 32.26213583000026,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-06-01",
-          "value": 75.06283513000017,
+          "value": 75.0857876200007,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-07-01",
-          "value": -17.927358180000738,
+          "value": -24.05408087000069,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-08-01",
-          "value": 30.212871679999807,
+          "value": 23.084431859999313,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-09-01",
-          "value": -36.399625909998576,
+          "value": -43.88138618999983,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         },
         {
           "date": "2026-10-01",
-          "value": -43.53074434000155,
+          "value": -43.9144517199984,
+          "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
+          "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 17.895793479998247,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m3 employed persons 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly num number"
         }
@@ -1368,149 +1374,155 @@
         },
         {
           "date": "2025-01-01",
-          "value": 4.12337931,
+          "value": 4.12616742,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-02-01",
-          "value": 4.07266575,
+          "value": 4.07295446,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-03-01",
-          "value": 4.08386347,
+          "value": 4.08375469,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-04-01",
-          "value": 4.06387786,
+          "value": 4.06347627,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-05-01",
-          "value": 4.11504743,
+          "value": 4.1148888,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-06-01",
-          "value": 4.34092208,
+          "value": 4.34008122,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-07-01",
-          "value": 4.27261736,
+          "value": 4.27145963,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-08-01",
-          "value": 4.23338559,
+          "value": 4.23357492,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-09-01",
-          "value": 4.44540033,
+          "value": 4.4490315,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-10-01",
-          "value": 4.29872853,
+          "value": 4.29989683,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-11-01",
-          "value": 4.30331091,
+          "value": 4.29775328,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-12-01",
-          "value": 4.10614735,
+          "value": 4.10585195,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-01-01",
-          "value": 4.07608501,
+          "value": 4.07921579,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-02-01",
-          "value": 4.30396393,
+          "value": 4.30434759,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-03-01",
-          "value": 4.28927538,
+          "value": 4.28917069,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-04-01",
-          "value": 4.50162383,
+          "value": 4.50397226,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-05-01",
-          "value": 4.39590207,
+          "value": 4.39644686,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-06-01",
-          "value": 4.45383088,
+          "value": 4.4507055,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-07-01",
-          "value": 4.50127786,
+          "value": 4.50149691,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-08-01",
-          "value": 4.66927473,
+          "value": 4.66895364,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-09-01",
-          "value": 4.74188818,
+          "value": 4.74236594,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-10-01",
-          "value": 4.86483265,
+          "value": 4.86222005,
+          "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
+          "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.83083193,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m13 unemployment rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         }
@@ -2447,7 +2459,7 @@
         },
         {
           "date": "2025-12-01",
-          "value": 0.5,
+          "value": 0.6,
           "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv",
           "release_type": "final",
           "note": "RBA table d1; series=DGFACOHM"
@@ -2518,6 +2530,13 @@
         {
           "date": "2026-10-01",
           "value": 0.4,
+          "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv",
+          "release_type": "final",
+          "note": "RBA table d1; series=DGFACOHM"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.5,
           "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv",
           "release_type": "final",
           "note": "RBA table d1; series=DGFACOHM"
@@ -3473,7 +3492,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 0.9,
+          "value": 0.8,
           "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv",
           "release_type": "final",
           "note": "RBA table d1; series=DGFACIHM"
@@ -3522,7 +3541,14 @@
         },
         {
           "date": "2026-10-01",
-          "value": 0.3,
+          "value": 0.2,
+          "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv",
+          "release_type": "final",
+          "note": "RBA table d1; series=DGFACIHM"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.2,
           "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv",
           "release_type": "final",
           "note": "RBA table d1; series=DGFACIHM"
@@ -6094,853 +6120,859 @@
       "data": [
         {
           "date": "2015-01-01",
-          "value": 64.76908773,
+          "value": 64.76944265,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-02-01",
-          "value": 64.89658797,
+          "value": 64.89642394,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-03-01",
-          "value": 64.8726213,
+          "value": 64.87249304,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-04-01",
-          "value": 64.80608843,
+          "value": 64.80569331,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-05-01",
-          "value": 64.84572427,
+          "value": 64.84531299,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-06-01",
-          "value": 64.80099589,
+          "value": 64.7987634,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-07-01",
-          "value": 65.09035102,
+          "value": 65.08950017,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-08-01",
-          "value": 64.92651998,
+          "value": 64.92548858,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-09-01",
-          "value": 64.98985674,
+          "value": 64.98891475,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-10-01",
-          "value": 65.1578312,
+          "value": 65.15775319,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-11-01",
-          "value": 65.22328074,
+          "value": 65.22282179,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2015-12-01",
-          "value": 65.15121203,
+          "value": 65.15258626,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-01-01",
-          "value": 65.27542406,
+          "value": 65.27603434,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-02-01",
-          "value": 65.00140732,
+          "value": 65.00126089,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-03-01",
-          "value": 64.94839063,
+          "value": 64.9482083,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-04-01",
-          "value": 64.90480047,
+          "value": 64.90444204,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-05-01",
-          "value": 64.84999226,
+          "value": 64.84948041,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-06-01",
-          "value": 64.87409997,
+          "value": 64.87093911,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-07-01",
-          "value": 64.9554177,
+          "value": 64.95425604,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-08-01",
-          "value": 64.59878971,
+          "value": 64.59802919,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-09-01",
-          "value": 64.45038954,
+          "value": 64.44936853,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-10-01",
-          "value": 64.4243574,
+          "value": 64.42454383,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-11-01",
-          "value": 64.60349414,
+          "value": 64.60334612,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2016-12-01",
-          "value": 64.73398242,
+          "value": 64.73570233,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-01-01",
-          "value": 64.62515306,
+          "value": 64.62599518,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-02-01",
-          "value": 64.52052614,
+          "value": 64.52040771,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-03-01",
-          "value": 64.69302145,
+          "value": 64.69338836,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-04-01",
-          "value": 64.76304017,
+          "value": 64.76242834,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-05-01",
-          "value": 64.81765264,
+          "value": 64.81672362,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-06-01",
-          "value": 64.9683738,
+          "value": 64.9639987,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-07-01",
-          "value": 65.0567805,
+          "value": 65.055499,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-08-01",
-          "value": 65.18156574,
+          "value": 65.18034128,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-09-01",
-          "value": 65.24910703,
+          "value": 65.24828357,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-10-01",
-          "value": 65.16088037,
+          "value": 65.16137808,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-11-01",
-          "value": 65.35863014,
+          "value": 65.35903498,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2017-12-01",
-          "value": 65.56177872,
+          "value": 65.56417191,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-01-01",
-          "value": 65.58772305,
+          "value": 65.58896734,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-02-01",
-          "value": 65.42764783,
+          "value": 65.42767469,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-03-01",
-          "value": 65.38196015,
+          "value": 65.38267876,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-04-01",
-          "value": 65.41218498,
+          "value": 65.41199601,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-05-01",
-          "value": 65.21986929,
+          "value": 65.21817834,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-06-01",
-          "value": 65.44445115,
+          "value": 65.43902457,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-07-01",
-          "value": 65.31721397,
+          "value": 65.31556634,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-08-01",
-          "value": 65.51453331,
+          "value": 65.51131721,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-09-01",
-          "value": 65.34272136,
+          "value": 65.34169916,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-10-01",
-          "value": 65.37359901,
+          "value": 65.3738437,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-11-01",
-          "value": 65.47535477,
+          "value": 65.47936977,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2018-12-01",
-          "value": 65.47088037,
+          "value": 65.4735272,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-01-01",
-          "value": 65.60915972,
+          "value": 65.61065538,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-02-01",
-          "value": 65.51103151,
+          "value": 65.51125783,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-03-01",
-          "value": 65.58565386,
+          "value": 65.58689096,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-04-01",
-          "value": 65.80297357,
+          "value": 65.80330751,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-05-01",
-          "value": 65.75641449,
+          "value": 65.75383395,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-06-01",
-          "value": 65.80162857,
+          "value": 65.79476035,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-07-01",
-          "value": 65.88230122,
+          "value": 65.8798342,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-08-01",
-          "value": 66.00687238,
+          "value": 66.00122544,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-09-01",
-          "value": 65.99301656,
+          "value": 65.99138987,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-10-01",
-          "value": 65.70692168,
+          "value": 65.70666158,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-11-01",
-          "value": 65.64203791,
+          "value": 65.65129554,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2019-12-01",
-          "value": 65.72362315,
+          "value": 65.72645066,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-01-01",
-          "value": 65.80190495,
+          "value": 65.8037937,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-02-01",
-          "value": 65.60138066,
+          "value": 65.60200484,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-03-01",
-          "value": 65.53229584,
+          "value": 65.53355931,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-04-01",
-          "value": 63.31378343,
+          "value": 63.31478044,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-05-01",
-          "value": 62.23625386,
+          "value": 62.23308844,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-06-01",
-          "value": 63.69282461,
+          "value": 63.68491404,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-07-01",
-          "value": 64.41997636,
+          "value": 64.41539375,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-08-01",
-          "value": 64.68212884,
+          "value": 64.67373213,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-09-01",
-          "value": 64.62262126,
+          "value": 64.61941411,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-10-01",
-          "value": 65.33802812,
+          "value": 65.33645752,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-11-01",
-          "value": 65.66886401,
+          "value": 65.68742324,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2020-12-01",
-          "value": 65.7743933,
+          "value": 65.77665306,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-01-01",
-          "value": 65.77895355,
+          "value": 65.78017551,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-02-01",
-          "value": 65.723214,
+          "value": 65.7244469,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-03-01",
-          "value": 65.88914056,
+          "value": 65.89173759,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-04-01",
-          "value": 65.68558628,
+          "value": 65.68683277,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-05-01",
-          "value": 65.86727081,
+          "value": 65.8634997,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-06-01",
-          "value": 65.87956096,
+          "value": 65.86988412,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-07-01",
-          "value": 65.78420462,
+          "value": 65.77752728,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-08-01",
-          "value": 64.99358792,
+          "value": 64.98247881,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-09-01",
-          "value": 64.43772971,
+          "value": 64.43252113,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-10-01",
-          "value": 64.47448647,
+          "value": 64.46725263,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-11-01",
-          "value": 65.83338973,
+          "value": 65.86423332,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2021-12-01",
-          "value": 65.88880613,
+          "value": 65.89209816,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-01-01",
-          "value": 66.04361326,
+          "value": 66.04441189,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-02-01",
-          "value": 66.17717767,
+          "value": 66.17981419,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-03-01",
-          "value": 66.11724565,
+          "value": 66.12081075,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-04-01",
-          "value": 66.22181586,
+          "value": 66.22282858,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-05-01",
-          "value": 66.36440042,
+          "value": 66.35991335,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-06-01",
-          "value": 66.48926386,
+          "value": 66.47792473,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-07-01",
-          "value": 66.28699858,
+          "value": 66.27795426,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-08-01",
-          "value": 66.54349242,
+          "value": 66.52923214,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-09-01",
-          "value": 66.48364861,
+          "value": 66.47611696,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-10-01",
-          "value": 66.40575561,
+          "value": 66.39161262,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-11-01",
-          "value": 66.63571932,
+          "value": 66.68148075,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2022-12-01",
-          "value": 66.47844285,
+          "value": 66.48324029,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-01-01",
-          "value": 66.48291712,
+          "value": 66.48336176,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-02-01",
-          "value": 66.43264338,
+          "value": 66.43657994,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-03-01",
-          "value": 66.66439741,
+          "value": 66.66872271,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-04-01",
-          "value": 66.5884197,
+          "value": 66.5888807,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-05-01",
-          "value": 66.7811839,
+          "value": 66.77583502,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-06-01",
-          "value": 66.63348503,
+          "value": 66.62040661,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-07-01",
-          "value": 66.61564962,
+          "value": 66.60497948,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-08-01",
-          "value": 66.76701745,
+          "value": 66.75084083,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-09-01",
-          "value": 66.49767458,
+          "value": 66.48486625,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-10-01",
-          "value": 66.79457469,
+          "value": 66.7757284,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-11-01",
-          "value": 66.99827749,
+          "value": 67.05428538,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2023-12-01",
-          "value": 66.66278395,
+          "value": 66.6701046,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-01-01",
-          "value": 66.57243616,
+          "value": 66.5740731,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-02-01",
-          "value": 66.67214608,
+          "value": 66.67750642,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-03-01",
-          "value": 66.53328847,
+          "value": 66.53719021,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-04-01",
-          "value": 66.74631287,
+          "value": 66.74583518,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-05-01",
-          "value": 66.745238,
+          "value": 66.73881194,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-06-01",
-          "value": 66.79188415,
+          "value": 66.77789862,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-07-01",
-          "value": 67.08434401,
+          "value": 67.07272078,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-08-01",
-          "value": 67.07473065,
+          "value": 67.05784939,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-09-01",
-          "value": 67.09005677,
+          "value": 67.07259523,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-10-01",
-          "value": 67.04993198,
+          "value": 67.02946532,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-11-01",
-          "value": 66.92171628,
+          "value": 66.98508581,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2024-12-01",
-          "value": 67.09334929,
+          "value": 67.10248783,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-01-01",
-          "value": 67.19735205,
+          "value": 67.20000093,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-02-01",
-          "value": 66.66521173,
+          "value": 66.67120002,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-03-01",
-          "value": 66.68999275,
+          "value": 66.69396199,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-04-01",
-          "value": 67.07151087,
+          "value": 67.07083478,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-05-01",
-          "value": 66.98195184,
+          "value": 66.97464882,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-06-01",
-          "value": 66.93828312,
+          "value": 66.92357509,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-07-01",
-          "value": 66.9932838,
+          "value": 66.98105672,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-08-01",
-          "value": 66.81859277,
+          "value": 66.80073743,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-09-01",
-          "value": 66.93340345,
+          "value": 66.91076024,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-10-01",
-          "value": 66.93420559,
+          "value": 66.91231169,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-11-01",
-          "value": 66.64174474,
+          "value": 66.70793451,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2025-12-01",
-          "value": 66.67856478,
+          "value": 66.68907274,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-01-01",
-          "value": 66.68714807,
+          "value": 66.69068419,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-02-01",
-          "value": 66.81446323,
+          "value": 66.82180298,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-03-01",
-          "value": 66.77594826,
+          "value": 66.77902074,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-04-01",
-          "value": 66.66512469,
+          "value": 66.66187358,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-05-01",
-          "value": 66.67905517,
+          "value": 66.66277553,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-06-01",
-          "value": 66.99097715,
+          "value": 66.97013393,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-07-01",
-          "value": 66.8407671,
+          "value": 66.81821922,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-08-01",
-          "value": 66.99295237,
+          "value": 66.96143289,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-09-01",
-          "value": 66.77740436,
+          "value": 66.7359969,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         },
         {
           "date": "2026-10-01",
-          "value": 66.5853826,
+          "value": 66.54612709,
+          "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
+          "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 66.53008286,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,LF/all?startPeriod=2015-01&dimensionAtObservation=TIME_PERIOD",
           "note": "abs lf 1 0 0 m12 participation rate 3 persons 1599 total age 20 seasonally adjusted aus australia m monthly pct percent"
         }
@@ -16413,995 +16445,1002 @@
       "data": [
         {
           "date": "2015-01-01",
-          "value": 14.8762252,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.8760995,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-02-01",
-          "value": 14.6743089,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.6742712,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-03-01",
-          "value": 14.2500518,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.2498788,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-04-01",
-          "value": 14.4311848,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4308389,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-05-01",
-          "value": 14.3122195,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.3118813,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-06-01",
-          "value": 14.3871175,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.3871791,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-07-01",
-          "value": 14.9155715,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.9150431,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-08-01",
-          "value": 14.4959359,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4952115,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-09-01",
           "value": 14.9345217,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-10-01",
-          "value": 14.6150983,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.615144,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-11-01",
-          "value": 14.4220362,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4219874,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2015-12-01",
-          "value": 14.1905536,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.1903672,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-01-01",
-          "value": 14.5593665,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.5592108,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-02-01",
-          "value": 14.0626242,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.06277,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-03-01",
-          "value": 14.034121,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0338816,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-04-01",
-          "value": 14.2575516,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.2571011,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-05-01",
-          "value": 14.0533892,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0527473,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-06-01",
-          "value": 14.4748461,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4751237,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-07-01",
-          "value": 14.7122399,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.7115716,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-08-01",
-          "value": 14.3797859,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.3792543,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-09-01",
-          "value": 14.3531972,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.3533041,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-10-01",
-          "value": 14.1006938,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.1007101,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-11-01",
-          "value": 14.2452667,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.2451036,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2016-12-01",
-          "value": 14.4007761,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4006844,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-01-01",
-          "value": 14.4212925,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4211692,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-02-01",
-          "value": 14.8713557,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.8717667,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-03-01",
-          "value": 14.431865,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.4315612,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-04-01",
-          "value": 14.3304459,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.3301117,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-05-01",
-          "value": 14.2745813,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.2729178,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-06-01",
-          "value": 14.0391323,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0397701,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-07-01",
-          "value": 14.1034696,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.1027094,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-08-01",
-          "value": 14.0998698,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0995369,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-09-01",
-          "value": 13.961233,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9617461,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-10-01",
-          "value": 13.8462358,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.8462275,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-11-01",
-          "value": 13.9660468,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9656099,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2017-12-01",
-          "value": 14.0766044,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0766377,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-01-01",
-          "value": 14.2082467,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.2080667,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-02-01",
-          "value": 14.0592503,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0598558,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-03-01",
-          "value": 14.0981773,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.0978994,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-04-01",
-          "value": 13.9700461,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9696359,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-05-01",
-          "value": 13.957362,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9547827,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-06-01",
-          "value": 13.9230246,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9238834,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-07-01",
-          "value": 13.7675459,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.7667776,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-08-01",
-          "value": 13.3856698,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.3858157,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-09-01",
-          "value": 13.276619,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.2775832,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-10-01",
-          "value": 13.2080488,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.2081254,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-11-01",
-          "value": 13.6186486,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.6173484,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2018-12-01",
-          "value": 13.3128991,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.3130312,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-01-01",
-          "value": 13.1275259,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.1276981,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-02-01",
-          "value": 12.9614341,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 12.9620813,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-03-01",
-          "value": 13.2804264,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.2802423,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-04-01",
-          "value": 13.6603315,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.6600868,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-05-01",
-          "value": 13.9086224,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9044899,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-06-01",
-          "value": 13.467314,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.4683616,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-07-01",
-          "value": 13.6594353,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.6589,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-08-01",
-          "value": 13.7131002,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.7139527,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-09-01",
-          "value": 13.5020021,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.503576,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-10-01",
-          "value": 13.7350937,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.7355124,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-11-01",
-          "value": 13.4808194,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.4784548,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2019-12-01",
-          "value": 13.3010087,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.3009954,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-01-01",
-          "value": 13.7823799,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.7827431,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-02-01",
-          "value": 13.6600545,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.6607765,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-03-01",
-          "value": 13.9174958,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.9171524,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-04-01",
-          "value": 19.8705868,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 19.8705384,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-05-01",
-          "value": 20.2714147,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 20.264316,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-06-01",
-          "value": 19.0272833,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 19.0288936,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-07-01",
-          "value": 18.5997831,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 18.5992766,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-08-01",
-          "value": 17.8619585,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 17.8640907,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-09-01",
-          "value": 18.0938331,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 18.096444,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-10-01",
-          "value": 17.1646088,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 17.1659473,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-11-01",
-          "value": 16.1208556,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 16.1159446,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2020-12-01",
-          "value": 15.0908633,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 15.0910749,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-01-01",
-          "value": 14.3557686,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.356809,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-02-01",
-          "value": 14.2205508,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.2210439,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-03-01",
-          "value": 13.5385538,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.5377174,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-04-01",
-          "value": 13.2710573,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.2714655,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-05-01",
-          "value": 12.8232496,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 12.8176233,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-06-01",
-          "value": 12.9126924,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 12.9142086,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-07-01",
-          "value": 12.9842583,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 12.9840659,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-08-01",
-          "value": 13.7081552,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.7105186,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-09-01",
-          "value": 13.7438929,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 13.7467139,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-10-01",
-          "value": 14.5777447,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 14.580144,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-11-01",
-          "value": 12.1460464,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 12.1403219,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2021-12-01",
-          "value": 10.8773596,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.8771604,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-01-01",
-          "value": 10.7259045,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.7271041,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-02-01",
-          "value": 10.6581133,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.6582631,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-03-01",
-          "value": 10.3155583,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.3143742,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-04-01",
-          "value": 10.0310028,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.0314193,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-05-01",
-          "value": 9.9230132,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9187502,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-06-01",
-          "value": 9.7112605,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.7125673,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-07-01",
-          "value": 9.5494482,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.5492952,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-08-01",
-          "value": 9.5055128,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.5075284,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-09-01",
-          "value": 9.5831061,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.5862944,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-10-01",
-          "value": 9.4404639,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.4434452,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-11-01",
-          "value": 9.4128152,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.4057366,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2022-12-01",
-          "value": 9.7164259,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.7162005,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-01-01",
-          "value": 9.8315412,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.8331213,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-02-01",
-          "value": 9.5402532,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.5401247,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-03-01",
-          "value": 9.8482758,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.8468412,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-04-01",
-          "value": 9.8486308,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.8485716,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-05-01",
-          "value": 10.0285188,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.0241935,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-06-01",
-          "value": 9.9451026,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9468695,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-07-01",
-          "value": 10.1594877,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.1589933,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-08-01",
-          "value": 10.2790503,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.2816072,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-09-01",
-          "value": 9.9101949,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9147931,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-10-01",
-          "value": 10.1974825,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.2025733,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-11-01",
-          "value": 10.5132779,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.5020178,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2023-12-01",
-          "value": 10.5684329,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.5679582,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-01-01",
-          "value": 10.7843755,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.7865693,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-02-01",
-          "value": 10.3794871,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.3791402,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-03-01",
-          "value": 10.3679121,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.3661937,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-04-01",
-          "value": 10.6535448,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.6530306,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-05-01",
-          "value": 10.6896604,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.6861094,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-06-01",
-          "value": 10.3271229,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.3286083,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-07-01",
-          "value": 10.4873637,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.48671,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-08-01",
-          "value": 10.6392263,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.6421992,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-09-01",
-          "value": 10.2527293,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.2591084,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-10-01",
-          "value": 10.2956241,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.3020152,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-11-01",
-          "value": 9.9511083,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9376958,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2024-12-01",
-          "value": 9.9739607,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9735105,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2025-01-01",
-          "value": 10.1009627,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.1035701,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-02-01",
-          "value": 10.016891,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.016442,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-03-01",
-          "value": 9.9742707,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.972529,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-04-01",
-          "value": 10.1079334,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.1067431,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-05-01",
-          "value": 9.9327972,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.93013,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-06-01",
-          "value": 10.1984078,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.2001097,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-07-01",
-          "value": 10.0829657,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.0820333,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-08-01",
-          "value": 9.9603452,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9633775,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-09-01",
-          "value": 10.3408842,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.3499955,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-10-01",
-          "value": 10.0163272,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.0239704,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-11-01",
-          "value": 10.4819263,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.4644285,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2025-12-01",
-          "value": 9.8402771,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.8396589,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-01-01",
-          "value": 9.9955546,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 9.9988332,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-02-01",
-          "value": 10.2041525,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.2037077,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-03-01",
-          "value": 10.2644214,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.2628651,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-04-01",
-          "value": 10.4207014,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.4213175,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-05-01",
-          "value": 10.6907668,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.6879617,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-06-01",
-          "value": 10.8989114,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.8993292,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-07-01",
-          "value": 10.8441717,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.8437652,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36",
           "release_type": "final"
         },
         {
           "date": "2026-08-01",
-          "value": 10.8785434,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 10.8774901,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2026-09-01",
-          "value": 11.0548575,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 11.0556413,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         },
         {
           "date": "2026-10-01",
-          "value": 11.0746644,
-          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2026/62020X29.xlsx",
+          "value": 11.0733579,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
+          "release_type": "final",
+          "note": "Official corrected ABS workbook; sheet=Data4; col=36"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 11.1127027,
+          "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026/62020X29.xlsx",
           "release_type": "final",
           "note": "Official corrected ABS workbook; sheet=Data4; col=36"
         }
@@ -17618,47 +17657,47 @@
           "value": 324.0,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         },
         {
           "date": "2025-05-01",
           "value": 335.5,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         },
         {
           "date": "2025-08-01",
           "value": 329.5,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         },
         {
           "date": "2025-11-01",
           "value": 329.6,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         },
         {
           "date": "2026-02-01",
           "value": 335.5,
           "source": "AU_ECON.xlsx",
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         },
         {
           "date": "2026-05-01",
           "value": 328.0,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         },
         {
           "date": "2026-08-01",
           "value": 325.0,
           "source_url": "https://data.api.abs.gov.au/rest/data/ABS,JV/all?startPeriod=2025-01&dimensionAtObservation=TIME_PERIOD",
-          "note": "abs jv 1 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
+          "note": "abs jv 1 0 0 m1 job vacancies 7 private and public tot all industries 20 seasonally adjusted aus australia q quarterly num number"
         }
       ],
       "ticker": "",
