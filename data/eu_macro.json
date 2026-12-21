@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:01:22.090671+00:00",
+  "generated_at": "2026-12-21T08:09:09.792487+00:00",
   "source": {
     "type": "official_source_update",
     "file": "eu_macro.json",
@@ -12139,7 +12139,7 @@
         },
         {
           "date": "2025-09-01",
-          "value": 96.9,
+          "value": 96.8,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001585934?lastNObservations=24",
           "status": "A"
         },
@@ -12151,7 +12151,7 @@
         },
         {
           "date": "2025-11-01",
-          "value": 98.2,
+          "value": 98.1,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001585934?lastNObservations=24",
           "status": "A"
         },
@@ -12223,7 +12223,13 @@
         },
         {
           "date": "2026-11-01",
-          "value": 104.1,
+          "value": 104.2,
+          "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001585934?lastNObservations=24",
+          "status": "A"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 104.5,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001585934?lastNObservations=24",
           "status": "A"
         }
@@ -13601,7 +13607,7 @@
         },
         {
           "date": "2026-01-01",
-          "value": 99.2,
+          "value": 99.4,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
           "status": "A"
         },
@@ -13613,19 +13619,19 @@
         },
         {
           "date": "2026-03-01",
-          "value": 97.6,
+          "value": 97.8,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
           "status": "A"
         },
         {
           "date": "2026-04-01",
-          "value": 94.1,
+          "value": 94.6,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
           "status": "A"
         },
         {
           "date": "2026-05-01",
-          "value": 93.9,
+          "value": 94.1,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
           "status": "A"
         },
@@ -13643,7 +13649,7 @@
         },
         {
           "date": "2026-08-01",
-          "value": 97.8,
+          "value": 97.6,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
           "status": "A"
         },
@@ -13661,7 +13667,13 @@
         },
         {
           "date": "2026-11-01",
-          "value": 94.6,
+          "value": 94.3,
+          "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
+          "status": "A"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 95.1,
           "source_url": "https://api.insee.fr/series/BDM/V1/data/SERIES_BDM/001565530?lastNObservations=24",
           "status": "A"
         }
