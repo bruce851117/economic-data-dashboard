@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:08:11.071375+00:00",
+  "generated_at": "2026-12-21T10:25:28.921928+00:00",
   "source": {
     "type": "excel_import",
     "file": "US_ECON.xlsx",
@@ -51641,6 +51641,10 @@
         {
           "date": "2026-11-01",
           "value": 3.7
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.5
         }
       ],
       "source": "University of Michigan"
@@ -52224,6 +52228,10 @@
         {
           "date": "2026-11-01",
           "value": 3.3
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.2
         }
       ],
       "source": "University of Michigan"
@@ -62881,6 +62889,10 @@
         {
           "date": "2026-11-01",
           "value": 51.5
+        },
+        {
+          "date": "2026-12-01",
+          "value": 56.4
         }
       ],
       "source": "University of Michigan"
@@ -63464,6 +63476,10 @@
         {
           "date": "2026-11-01",
           "value": 49.4
+        },
+        {
+          "date": "2026-12-01",
+          "value": 52.9
         }
       ],
       "source": "University of Michigan"
@@ -64047,6 +64063,10 @@
         {
           "date": "2026-11-01",
           "value": 52.9
+        },
+        {
+          "date": "2026-12-01",
+          "value": 58.7
         }
       ],
       "source": "University of Michigan"
@@ -64626,6 +64646,10 @@
         {
           "date": "2026-10-01",
           "value": 62
+        },
+        {
+          "date": "2026-11-01",
+          "value": 68
         }
       ],
       "source": "University of Michigan"
@@ -65205,6 +65229,10 @@
         {
           "date": "2026-10-01",
           "value": 81
+        },
+        {
+          "date": "2026-11-01",
+          "value": 87
         }
       ],
       "source": "University of Michigan"
@@ -71798,7 +71826,11 @@
         },
         {
           "date": "2026-12-05",
-          "value": 193
+          "value": 195
+        },
+        {
+          "date": "2026-12-12",
+          "value": 181
         }
       ],
       "new": true
