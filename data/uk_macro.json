@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:07:06.076390+00:00",
+  "generated_at": "2026-12-21T08:20:29.876321+00:00",
   "source": {
     "type": "excel_import",
     "file": "uk econ.xlsx",
@@ -9100,6 +9100,11 @@
           "date": "2026-11-01",
           "value": -22.0,
           "source_url": "https://tradingeconomics.com/united-kingdom/consumer-confidence"
+        },
+        {
+          "date": "2026-12-01",
+          "value": -22.0,
+          "source_url": "https://tradingeconomics.com/united-kingdom/consumer-confidence"
         }
       ]
     },
@@ -9628,7 +9633,7 @@
         },
         {
           "date": "2018-12-01",
-          "value": 3.0,
+          "value": 2.9,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R380C3",
@@ -9808,7 +9813,7 @@
         },
         {
           "date": "2020-06-01",
-          "value": 1.6,
+          "value": 1.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R398C3",
@@ -9858,7 +9863,7 @@
         },
         {
           "date": "2020-11-01",
-          "value": 5.7,
+          "value": 5.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R403C3",
@@ -9938,7 +9943,7 @@
         },
         {
           "date": "2021-07-01",
-          "value": 0.7,
+          "value": 0.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R411C3",
@@ -10048,7 +10053,7 @@
         },
         {
           "date": "2022-06-01",
-          "value": -7.6,
+          "value": -7.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R422C3",
@@ -10098,7 +10103,7 @@
         },
         {
           "date": "2022-11-01",
-          "value": -7.3,
+          "value": -7.4,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R427C3",
@@ -10178,7 +10183,7 @@
         },
         {
           "date": "2023-07-01",
-          "value": -3.6,
+          "value": -3.7,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R435C3",
@@ -10238,7 +10243,7 @@
         },
         {
           "date": "2024-01-01",
-          "value": -0.7,
+          "value": -0.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R441C3",
@@ -10288,7 +10293,7 @@
         },
         {
           "date": "2024-06-01",
-          "value": -2.1,
+          "value": -2.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R446C3",
@@ -10318,7 +10323,7 @@
         },
         {
           "date": "2024-09-01",
-          "value": 2.0,
+          "value": 2.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R449C3",
@@ -10328,7 +10333,7 @@
         },
         {
           "date": "2024-10-01",
-          "value": 0.2,
+          "value": 0.3,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R450C3",
@@ -10468,7 +10473,7 @@
         },
         {
           "date": "2025-12-01",
-          "value": 1.5,
+          "value": 1.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R464C3",
@@ -10478,7 +10483,7 @@
         },
         {
           "date": "2026-01-01",
-          "value": 5.0,
+          "value": 4.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R465C3",
@@ -10488,7 +10493,7 @@
         },
         {
           "date": "2026-02-01",
-          "value": 1.8,
+          "value": 1.7,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R466C3",
@@ -10498,7 +10503,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 0.5,
+          "value": 0.4,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R467C3",
@@ -10508,7 +10513,7 @@
         },
         {
           "date": "2026-04-01",
-          "value": 0.7,
+          "value": 0.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R468C3",
@@ -10518,7 +10523,7 @@
         },
         {
           "date": "2026-05-01",
-          "value": 4.1,
+          "value": 3.9,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R469C3",
@@ -10528,7 +10533,7 @@
         },
         {
           "date": "2026-06-01",
-          "value": 3.7,
+          "value": 3.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R470C3",
@@ -10538,7 +10543,7 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1.3,
+          "value": 1.4,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R471C3",
@@ -10548,7 +10553,7 @@
         },
         {
           "date": "2026-08-01",
-          "value": 2.7,
+          "value": 2.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R472C3",
@@ -10558,7 +10563,7 @@
         },
         {
           "date": "2026-09-01",
-          "value": 0.4,
+          "value": 0.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R473C3",
@@ -10568,10 +10573,20 @@
         },
         {
           "date": "2026-10-01",
-          "value": 2.5,
+          "value": 2.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
           "source_sheet": "KPSA1",
           "source_cell": "R474C3",
+          "source_section": "Percentage change on same month a year earlier",
+          "dataset_code": "J45U",
+          "measure": "KPSA 1 - Percentage change on same month a year earlier; All retailing excluding automotive fuel (J45U)"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2.9,
+          "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsalesindexreferencetables/current/mainreferencetables.xlsx",
+          "source_sheet": "KPSA1",
+          "source_cell": "R475C3",
           "source_section": "Percentage change on same month a year earlier",
           "dataset_code": "J45U",
           "measure": "KPSA 1 - Percentage change on same month a year earlier; All retailing excluding automotive fuel (J45U)"
@@ -10643,7 +10658,7 @@
         },
         {
           "date": "2015-12-01",
-          "value": 0.4,
+          "value": 0.3,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -10833,7 +10848,7 @@
         },
         {
           "date": "2019-02-01",
-          "value": 0.1,
+          "value": 0.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -10853,7 +10868,7 @@
         },
         {
           "date": "2019-06-01",
-          "value": 1.3,
+          "value": 1.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -10883,12 +10898,12 @@
         },
         {
           "date": "2019-12-01",
-          "value": 1.1,
+          "value": 1.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2020-01-01",
-          "value": 0.1,
+          "value": 0.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -10913,12 +10928,12 @@
         },
         {
           "date": "2020-06-01",
-          "value": 12.1,
+          "value": 12.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2020-07-01",
-          "value": 3.3,
+          "value": 3.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -10978,7 +10993,7 @@
         },
         {
           "date": "2021-07-01",
-          "value": -2.5,
+          "value": -2.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11038,12 +11053,12 @@
         },
         {
           "date": "2022-07-01",
-          "value": 0.6,
+          "value": 0.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2022-08-01",
-          "value": -1.9,
+          "value": -1.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11098,12 +11113,12 @@
         },
         {
           "date": "2023-07-01",
-          "value": -1.3,
+          "value": -1.4,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2023-08-01",
-          "value": -0.2,
+          "value": -0.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11143,7 +11158,7 @@
         },
         {
           "date": "2024-04-01",
-          "value": -1.1,
+          "value": -1.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11158,12 +11173,12 @@
         },
         {
           "date": "2024-07-01",
-          "value": 1.0,
+          "value": 0.9,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2024-08-01",
-          "value": 0.1,
+          "value": 0.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11178,7 +11193,7 @@
         },
         {
           "date": "2024-11-01",
-          "value": 0.2,
+          "value": 0.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11188,7 +11203,7 @@
         },
         {
           "date": "2025-01-01",
-          "value": -1.4,
+          "value": -1.3,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11218,12 +11233,12 @@
         },
         {
           "date": "2025-07-01",
-          "value": 1.7,
+          "value": 1.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2025-08-01",
-          "value": -0.4,
+          "value": -0.3,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11233,22 +11248,22 @@
         },
         {
           "date": "2025-10-01",
-          "value": -1.2,
+          "value": -1.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2025-11-01",
-          "value": -0.6,
+          "value": -0.7,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2025-12-01",
-          "value": 0.0,
+          "value": 0.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2026-01-01",
-          "value": 2.0,
+          "value": 1.9,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11263,7 +11278,7 @@
         },
         {
           "date": "2026-04-01",
-          "value": 0.0,
+          "value": -0.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11273,7 +11288,7 @@
         },
         {
           "date": "2026-06-01",
-          "value": 0.5,
+          "value": 0.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
@@ -11283,17 +11298,22 @@
         },
         {
           "date": "2026-08-01",
-          "value": 1.0,
+          "value": 0.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2026-09-01",
-          "value": -0.9,
+          "value": -1.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         },
         {
           "date": "2026-10-01",
           "value": 0.9,
+          "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/retailindustry/datasets/retailsales/current/drsi.csv"
         }
       ],
@@ -14786,7 +14806,7 @@
       "data": [
         {
           "date": "2019-01-01",
-          "value": 5.0199,
+          "value": 5.0,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -14796,192 +14816,192 @@
         },
         {
           "date": "2019-03-01",
-          "value": 5.1521,
+          "value": 5.1288,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-04-01",
-          "value": 4.4042,
+          "value": 4.3611,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-05-01",
-          "value": 4.3452,
+          "value": 4.3478,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-06-01",
-          "value": 4.0549,
+          "value": 4.096,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-07-01",
-          "value": 3.7798,
+          "value": 3.7482,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-08-01",
-          "value": 3.9062,
+          "value": 3.924,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-09-01",
-          "value": 3.9957,
+          "value": 3.924,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2019-10-01",
-          "value": 3.4672,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2019-11-01",
-          "value": 3.5503,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2019-12-01",
-          "value": 3.7031,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-01-01",
-          "value": 1.1905,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-02-01",
-          "value": 1.4103,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-03-01",
-          "value": 2.439,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-04-01",
-          "value": 4.3794,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-05-01",
-          "value": 4.0512,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-06-01",
-          "value": 3.3811,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-07-01",
-          "value": 3.2537,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-08-01",
-          "value": 3.3314,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-09-01",
-          "value": 3.3837,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-10-01",
-          "value": 3.5793,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2020-11-01",
           "value": 3.3333,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
+          "date": "2019-11-01",
+          "value": 3.5421,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2019-12-01",
+          "value": 3.6634,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-01-01",
+          "value": 1.2117,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-02-01",
+          "value": 1.4493,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-03-01",
+          "value": 2.4995,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-04-01",
+          "value": 4.2553,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-05-01",
+          "value": 4.1088,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-06-01",
+          "value": 3.3353,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-07-01",
+          "value": 3.3185,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-08-01",
+          "value": 3.3478,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-09-01",
+          "value": 3.3737,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-10-01",
+          "value": 3.596,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2020-11-01",
+          "value": 3.3375,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
           "date": "2020-12-01",
-          "value": 3.3945,
+          "value": 3.4483,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-01-01",
-          "value": 3.7647,
+          "value": 3.75,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-02-01",
-          "value": 3.6915,
+          "value": 3.7664,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-03-01",
-          "value": 3.032,
+          "value": 2.9739,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-04-01",
-          "value": 0.61,
+          "value": 0.8649,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-05-01",
-          "value": 1.4737,
+          "value": 1.3889,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-06-01",
-          "value": 2.1182,
+          "value": 2.0948,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-07-01",
-          "value": 2.7027,
+          "value": 2.6725,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-08-01",
-          "value": 3.0073,
+          "value": 3.039,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-09-01",
-          "value": 3.2018,
+          "value": 3.1982,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-10-01",
-          "value": 3.211,
+          "value": 3.2072,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-11-01",
-          "value": 3.4296,
+          "value": 3.4444,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2021-12-01",
-          "value": 3.4843,
+          "value": 3.4904,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2022-01-01",
-          "value": 3.7736,
+          "value": 3.8198,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2022-02-01",
-          "value": 4.0044,
+          "value": 4.0,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2022-03-01",
-          "value": 4.9454,
+          "value": 4.9679,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2022-04-01",
-          "value": 6.4907,
+          "value": 6.519,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -14991,7 +15011,7 @@
         },
         {
           "date": "2022-06-01",
-          "value": 6.3939,
+          "value": 6.4771,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -15001,7 +15021,7 @@
         },
         {
           "date": "2022-08-01",
-          "value": 6.5121,
+          "value": 6.5024,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -15011,27 +15031,27 @@
         },
         {
           "date": "2022-10-01",
-          "value": 6.444,
+          "value": 6.4865,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2022-11-01",
-          "value": 6.1224,
+          "value": 6.1562,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2022-12-01",
-          "value": 6.3658,
+          "value": 6.3425,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-01-01",
-          "value": 6.1815,
+          "value": 6.1782,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-02-01",
-          "value": 6.2098,
+          "value": 6.2329,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -15041,52 +15061,52 @@
         },
         {
           "date": "2023-04-01",
-          "value": 7.4074,
+          "value": 7.4627,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-05-01",
-          "value": 7.5453,
+          "value": 7.5481,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-06-01",
-          "value": 7.6484,
+          "value": 7.6923,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-07-01",
-          "value": 7.732,
+          "value": 7.7982,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-08-01",
-          "value": 7.1241,
+          "value": 7.1429,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-09-01",
-          "value": 6.9849,
+          "value": 6.9767,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-10-01",
-          "value": 6.5755,
+          "value": 6.5886,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-11-01",
-          "value": 6.3988,
+          "value": 6.4286,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2023-12-01",
-          "value": 6.5152,
+          "value": 6.5355,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-01-01",
-          "value": 6.4815,
+          "value": 6.4846,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -15096,72 +15116,72 @@
         },
         {
           "date": "2024-03-01",
-          "value": 6.5632,
+          "value": 6.5473,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-04-01",
-          "value": 7.159,
+          "value": 7.1429,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-05-01",
-          "value": 6.6756,
+          "value": 6.6907,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-06-01",
-          "value": 6.9073,
+          "value": 6.895,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-07-01",
-          "value": 6.4186,
+          "value": 6.3918,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-08-01",
-          "value": 6.6667,
+          "value": 6.6121,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-09-01",
-          "value": 6.7781,
+          "value": 6.7518,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-10-01",
-          "value": 6.3694,
+          "value": 6.3577,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-11-01",
-          "value": 6.1428,
+          "value": 6.1076,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2024-12-01",
-          "value": 5.9144,
+          "value": 5.9063,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-01-01",
-          "value": 5.9572,
+          "value": 5.9315,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-02-01",
-          "value": 5.5947,
+          "value": 5.5788,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-03-01",
-          "value": 5.501,
+          "value": 5.5003,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-04-01",
-          "value": 5.3571,
+          "value": 5.3278,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -15171,67 +15191,67 @@
         },
         {
           "date": "2025-06-01",
-          "value": 5.3311,
+          "value": 5.3593,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-07-01",
-          "value": 5.2587,
+          "value": 5.2324,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-08-01",
-          "value": 4.9975,
+          "value": 4.9964,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-09-01",
-          "value": 5.0847,
+          "value": 5.0644,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-10-01",
-          "value": 4.8544,
+          "value": 4.848,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-11-01",
-          "value": 4.5,
+          "value": 4.4898,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2025-12-01",
-          "value": 4.0984,
+          "value": 4.1023,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2026-01-01",
-          "value": 4.1667,
+          "value": 4.1467,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2026-02-01",
-          "value": 4.0312,
+          "value": 4.0273,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2026-03-01",
-          "value": 4.0008,
-          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
-        },
-        {
-          "date": "2026-04-01",
           "value": 4.0006,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
+          "date": "2026-04-01",
+          "value": 4.1467,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
           "date": "2026-05-01",
-          "value": 3.9999,
+          "value": 4.1993,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2026-06-01",
-          "value": 3.967,
+          "value": 4.095,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
@@ -15241,17 +15261,22 @@
         },
         {
           "date": "2026-08-01",
-          "value": 3.9462,
+          "value": 3.9244,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2026-09-01",
-          "value": 3.5258,
+          "value": 3.5388,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         },
         {
           "date": "2026-10-01",
-          "value": 3.6034,
+          "value": 3.5846,
+          "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.6992,
           "source_url": "https://raw.githubusercontent.com/hiring-lab/indeed-wage-tracker/main/posted-wage-growth-by-country.csv"
         }
       ],
@@ -19433,7 +19458,7 @@
         },
         {
           "date": "2025-11-01",
-          "value": 730.0,
+          "value": 732.0,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/unem",
           "source_frequency": "monthly"
         },
@@ -19487,19 +19512,25 @@
         },
         {
           "date": "2026-08-01",
-          "value": 708.0,
+          "value": 707.0,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/unem",
           "source_frequency": "monthly"
         },
         {
           "date": "2026-09-01",
-          "value": 697.0,
+          "value": 700.0,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/unem",
           "source_frequency": "monthly"
         },
         {
           "date": "2026-10-01",
-          "value": 690.0,
+          "value": 695.0,
+          "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/unem",
+          "source_frequency": "monthly"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 704.0,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/unem",
           "source_frequency": "monthly"
         }
