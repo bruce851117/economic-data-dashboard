@@ -5,8 +5,8 @@
   "source_url": "https://www.bls.gov/ppi/",
   "title": "Selected Producer Price Indexes",
   "description": "Monthly percent changes calculated from selected BLS PPI index levels.",
-  "updated_at_utc": "2026-11-16T00:23:25.441147+00:00",
-  "data_changed": false,
+  "updated_at_utc": "2026-12-22T00:16:15.860291+00:00",
+  "data_changed": true,
   "default_months": 6,
   "available_filter_options": [
     3,
@@ -24,13 +24,6 @@
     "caveat": "This is a mechanical proxy based on selected PPI components, not an official BEA Core PCE estimate."
   },
   "periods": [
-    {
-      "year": 2025,
-      "month": 11,
-      "period": "2025-11",
-      "period_name": "November",
-      "label": "25 Nov"
-    },
     {
       "year": 2025,
       "month": 12,
@@ -107,6 +100,13 @@
       "period": "2026-10",
       "period_name": "October",
       "label": "26 Oct"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "period": "2026-11",
+      "period_name": "November",
+      "label": "26 Nov"
     }
   ],
   "rows": [
@@ -122,7 +122,6 @@
       "available": true,
       "series_title": "PPI industry sub-sector data for Hospitals, not seasonally adjusted",
       "values": [
-        0.220578,
         -0.403167,
         0.64477,
         0.012845,
@@ -132,11 +131,11 @@
         0.729428,
         -0.003174,
         0.216259,
-        0.009107,
-        0.677011
+        -0.000396,
+        0.656881,
+        -0.055465
       ],
       "index_values": [
-        248.532,
         247.53,
         249.126,
         249.158,
@@ -146,8 +145,9 @@
         252.021,
         252.013,
         252.558,
-        252.581,
-        254.291
+        252.557,
+        254.216,
+        254.075
       ]
     },
     {
@@ -162,7 +162,6 @@
       "available": true,
       "series_title": "PPI industry data for Nursing care facilities, not seasonally adjusted",
       "values": [
-        0.193517,
         -0.065297,
         1.057823,
         0.008848,
@@ -170,13 +169,13 @@
         0.32563,
         0.155525,
         0.025993,
-        0.367521,
-        0.012441,
-        0.239715,
-        0.49975
+        0.361446,
+        0.015805,
+        0.188617,
+        0.457735,
+        0.019375
       ],
       "index_values": [
-        290.976,
         290.786,
         293.862,
         293.888,
@@ -184,10 +183,11 @@
         295.773,
         296.233,
         296.31,
-        297.399,
-        297.436,
-        298.149,
-        299.639
+        297.381,
+        297.428,
+        297.989,
+        299.353,
+        299.411
       ]
     },
     {
@@ -202,7 +202,6 @@
       "available": true,
       "series_title": "PPI industry group data for Offices of physicians, not seasonally adjusted",
       "values": [
-        -0.002011,
         0.062343,
         0.717506,
         0.087802,
@@ -210,13 +209,13 @@
         0.090886,
         0.04507,
         -0.02915,
-        -0.023857,
-        0.008617,
-        0.000663,
-        0.044407
+        0.087476,
+        0.008608,
+        0.000662,
+        0.04502,
+        0.01125
       ],
       "index_values": [
-        149.174,
         149.267,
         150.338,
         150.47,
@@ -224,10 +223,11 @@
         150.875,
         150.943,
         150.899,
-        150.863,
-        150.876,
-        150.877,
-        150.944
+        151.031,
+        151.044,
+        151.045,
+        151.113,
+        151.13
       ]
     },
     {
@@ -242,7 +242,6 @@
       "available": true,
       "series_title": "PPI industry data for Home health care services, not seasonally adjusted",
       "values": [
-        0.0,
         0.016869,
         0.469339,
         0.220549,
@@ -253,10 +252,10 @@
         0.114236,
         0.0,
         0.0,
-        0.247804
+        0.287568,
+        0.001149
       ],
       "index_values": [
-        171.915,
         171.944,
         172.751,
         173.132,
@@ -267,7 +266,8 @@
         173.524,
         173.524,
         173.524,
-        173.954
+        174.023,
+        174.025
       ]
     },
     {
@@ -283,7 +283,6 @@
       "series_title": "PPI industry data for Medical laboratories-Medical laboratory services, not seasonally adjusted",
       "values": [
         0.0,
-        0.0,
         0.090453,
         0.0,
         0.033993,
@@ -293,10 +292,10 @@
         0.004138,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "index_values": [
-        120.504,
         120.504,
         120.613,
         120.613,
@@ -304,6 +303,7 @@
         120.695,
         120.841,
         120.841,
+        120.846,
         120.846,
         120.846,
         120.846,
@@ -323,7 +323,6 @@
       "series_title": "PPI industry data for Diagnostic imaging centers-Diagnostic imaging services, not seasonally adjusted",
       "values": [
         0.0,
-        0.0,
         0.6171,
         0.0,
         0.365519,
@@ -333,10 +332,10 @@
         0.0,
         0.0,
         0.0,
-        -0.051888
+        0.0,
+        0.0
       ],
       "index_values": [
-        120.726,
         120.726,
         121.471,
         121.471,
@@ -347,7 +346,8 @@
         123.342,
         123.342,
         123.342,
-        123.278
+        123.342,
+        123.342
       ]
     },
     {
@@ -362,7 +362,6 @@
       "available": true,
       "series_title": "PPI industry data for Portfolio management and investment advice, not seasonally adjusted",
       "values": [
-        1.266406,
         0.568949,
         2.429927,
         0.991168,
@@ -370,13 +369,13 @@
         -1.445653,
         4.90576,
         0.66851,
-        5.776201,
-        -1.415443,
-        0.894129,
-        0.498491
+        6.121364,
+        -1.434373,
+        0.787927,
+        -0.260589,
+        -0.068819
       ],
       "index_values": [
-        142.895,
         143.708,
         147.2,
         148.659,
@@ -384,10 +383,11 @@
         147.867,
         155.121,
         156.158,
-        165.178,
-        162.84,
-        164.296,
-        165.115
+        165.717,
+        163.34,
+        164.627,
+        164.198,
+        164.085
       ]
     },
     {
@@ -402,7 +402,6 @@
       "available": true,
       "series_title": "PPI industry data for Investment banking and securities intermediation-Brokerage services, equities and ETFs, not seasonally adjusted",
       "values": [
-        0.759945,
         1.124737,
         1.175464,
         2.310747,
@@ -412,11 +411,11 @@
         0.32544,
         2.77967,
         0.139497,
-        0.297759,
-        0.0
+        0.63905,
+        1.39456,
+        1.511894
       ],
       "index_values": [
-        53.168,
         53.766,
         54.398,
         55.655,
@@ -426,8 +425,9 @@
         55.798,
         57.349,
         57.429,
-        57.6,
-        57.6
+        57.796,
+        58.602,
+        59.488
       ]
     },
     {
@@ -442,7 +442,6 @@
       "available": true,
       "series_title": "PPI industry data for Investment banking and securities intermediation-Brokerage services, all other securities, not seasonally adjusted",
       "values": [
-        -0.018751,
         0.058944,
         -0.001339,
         -0.040166,
@@ -452,11 +451,11 @@
         0.0,
         0.187505,
         0.0,
-        0.124769,
-        0.0
+        0.05973,
+        -0.566433,
+        0.130742
       ],
       "index_values": [
-        74.647,
         74.691,
         74.69,
         74.66,
@@ -466,8 +465,9 @@
         75.198,
         75.339,
         75.339,
-        75.433,
-        75.433
+        75.384,
+        74.957,
+        75.055
       ]
     },
     {
@@ -482,7 +482,6 @@
       "available": true,
       "series_title": "PPI industry data for Investment banking and securities intermediation-Dealer transactions, debt securities and all other trading, not seasonally adjusted",
       "values": [
-        -4.486591,
         1.629288,
         -0.247263,
         -0.064804,
@@ -493,10 +492,10 @@
         -2.509164,
         -2.76094,
         3.37353,
-        4.68071
+        4.68071,
+        4.529947
       ],
       "index_values": [
-        121.771,
         123.755,
         123.449,
         123.369,
@@ -507,7 +506,8 @@
         123.4,
         119.993,
         124.041,
-        129.847
+        129.847,
+        135.729
       ]
     },
     {
@@ -522,7 +522,6 @@
       "available": true,
       "series_title": "PPI industry data for Investment banking and securities intermediation-Dealer transactions, equity securities, not seasonally adjusted",
       "values": [
-        -0.529981,
         3.291974,
         -3.114451,
         27.076075,
@@ -533,10 +532,10 @@
         -5.320625,
         0.102818,
         -14.275932,
-        -6.382192
+        -6.382192,
+        19.865025
       ],
       "index_values": [
-        178.677,
         184.559,
         178.811,
         227.226,
@@ -547,7 +546,8 @@
         274.271,
         274.553,
         235.358,
-        220.337
+        220.337,
+        264.107
       ]
     },
     {
@@ -562,7 +562,6 @@
       "available": true,
       "series_title": "PPI industry data for Investment banking and securities intermediation-Other securities related services including margin lending and mutual fund sales, not seasonally adjusted",
       "values": [
-        -0.294649,
         -0.352686,
         -1.679729,
         -0.629472,
@@ -570,13 +569,13 @@
         0.499895,
         1.073486,
         -0.117243,
-        0.315152,
-        0.287613,
-        0.010295,
-        1.000961
+        0.32255,
+        0.305782,
+        -0.857206,
+        1.095973,
+        -1.754986
       ],
       "index_values": [
-        206.416,
         205.688,
         202.233,
         200.96,
@@ -584,10 +583,11 @@
         200.841,
         202.997,
         202.759,
-        203.398,
-        203.983,
-        204.004,
-        206.046
+        203.413,
+        204.035,
+        202.286,
+        204.503,
+        200.914
       ]
     },
     {
@@ -602,7 +602,6 @@
       "available": true,
       "series_title": "PPI industry data for Commercial banking-Trust services, not seasonally adjusted",
       "values": [
-        21.218637,
         0.015698,
         -0.043164,
         -0.41612,
@@ -613,10 +612,10 @@
         0.023155,
         8.221579,
         0.006112,
-        0.0
+        -0.020626,
+        0.853486
       ],
       "index_values": [
-        127.402,
         127.422,
         127.367,
         126.837,
@@ -627,7 +626,8 @@
         120.95,
         130.894,
         130.902,
-        130.902
+        130.875,
+        131.992
       ]
     },
     {
@@ -642,7 +642,6 @@
       "available": true,
       "series_title": "PPI industry data for Direct health and medical insurance carriers, not seasonally adjusted",
       "values": [
-        0.004094,
         -0.004549,
         6.439359,
         0.0,
@@ -650,13 +649,13 @@
         0.000855,
         0.081632,
         -0.017936,
-        0.328456,
+        0.360917,
         0.0,
-        0.050661,
-        0.023828
+        0.05107,
+        0.029776,
+        0.0
       ],
       "index_values": [
-        219.83,
         219.82,
         233.975,
         233.975,
@@ -664,10 +663,11 @@
         233.977,
         234.168,
         234.126,
-        234.895,
-        234.895,
-        235.014,
-        235.07
+        234.971,
+        234.971,
+        235.091,
+        235.161,
+        235.161
       ]
     },
     {
@@ -682,7 +682,6 @@
       "available": true,
       "series_title": "PPI industry data for Direct property and casualty insurers-Worker's compensation insurance, not seasonally adjusted",
       "values": [
-        -0.299383,
         0.0,
         -0.724491,
         0.018004,
@@ -693,10 +692,10 @@
         0.109712,
         0.057231,
         -0.537909,
-        0.0
+        0.0,
+        0.365848
       ],
       "index_values": [
-        83.921,
         83.921,
         83.313,
         83.328,
@@ -707,7 +706,8 @@
         82.123,
         82.17,
         81.728,
-        81.728
+        81.728,
+        82.027
       ]
     },
     {
@@ -722,7 +722,6 @@
       "available": true,
       "series_title": "PPI industry data for Direct property and casualty insurers-Private passenger auto insurance, not seasonally adjusted",
       "values": [
-        0.344735,
         0.046848,
         0.134727,
         0.134136,
@@ -730,13 +729,13 @@
         -0.158921,
         -0.351492,
         0.308794,
-        -0.033977,
-        0.028256,
-        -0.076965,
-        0.015978
+        -0.031521,
+        0.028255,
+        -0.075735,
+        0.015978,
+        -0.143369
       ],
       "index_values": [
-        243.341,
         243.455,
         243.783,
         244.11,
@@ -744,10 +743,11 @@
         244.387,
         243.528,
         244.28,
-        244.197,
-        244.266,
-        244.078,
-        244.117
+        244.203,
+        244.272,
+        244.087,
+        244.126,
+        243.776
       ]
     },
     {
@@ -762,7 +762,6 @@
       "available": true,
       "series_title": "PPI industry data for Premiums for property and casualty insurance-Premiums for homeowner's insurance, not seasonally adjusted",
       "values": [
-        0.043172,
         0.120471,
         0.001078,
         -0.014008,
@@ -772,11 +771,11 @@
         0.076597,
         0.013233,
         -0.082607,
-        0.061917,
-        -0.005365
+        0.060844,
+        -0.005365,
+        -0.00465
       ],
       "index_values": [
-        278.076,
         278.411,
         278.414,
         278.375,
@@ -786,8 +785,9 @@
         279.599,
         279.636,
         279.405,
-        279.578,
-        279.563
+        279.575,
+        279.56,
+        279.547
       ]
     },
     {
@@ -802,7 +802,6 @@
       "available": true,
       "series_title": "PPI industry data for Scheduled passenger air transportation-Domestic, not seasonally adjusted",
       "values": [
-        -2.397884,
         2.65904,
         1.069697,
         1.356958,
@@ -812,11 +811,11 @@
         1.746628,
         -2.971775,
         -0.419112,
-        4.090611,
-        3.620707
+        4.080528,
+        3.459308,
+        0.014657
       ],
       "index_values": [
-        411.878,
         422.83,
         427.353,
         433.152,
@@ -826,8 +825,9 @@
         472.142,
         458.111,
         456.191,
-        474.852,
-        492.045
+        474.806,
+        491.231,
+        491.303
       ]
     },
     {
@@ -842,7 +842,6 @@
       "available": true,
       "series_title": "PPI Commodity data for Professional services (partial)-Legal services, not seasonally adjusted",
       "values": [
-        -0.247831,
         -0.612767,
         4.693933,
         1.697984,
@@ -853,10 +852,10 @@
         -0.697673,
         0.820493,
         -0.361152,
-        0.309418
+        0.3104,
+        0.749119
       ],
       "index_values": [
-        191.59,
         190.416,
         199.354,
         202.739,
@@ -867,7 +866,8 @@
         202.683,
         204.346,
         203.608,
-        204.238
+        204.24,
+        205.77
       ]
     },
     {
@@ -882,7 +882,6 @@
       "available": true,
       "series_title": "PPI industry data for Staffing services (except PEOs)-Employment placement services, not seasonally adjusted",
       "values": [
-        1.668128,
         0.526663,
         1.463161,
         -0.393988,
@@ -892,11 +891,11 @@
         -0.301922,
         2.552754,
         -1.69607,
-        -0.137359,
-        0.382435
+        -0.136717,
+        -2.78308,
+        0.083304
       ],
       "index_values": [
-        153.039,
         153.845,
         156.096,
         155.481,
@@ -906,8 +905,9 @@
         154.539,
         158.484,
         155.796,
-        155.582,
-        156.177
+        155.583,
+        151.253,
+        151.379
       ]
     },
     {
@@ -922,7 +922,6 @@
       "available": true,
       "series_title": "PPI Commodity data for Textile products and apparel-Apparel, not seasonally adjusted",
       "values": [
-        0.020305,
         1.598209,
         0.096879,
         0.187521,
@@ -930,13 +929,13 @@
         0.945275,
         0.12976,
         0.028068,
-        0.026269,
-        0.143846,
-        0.081058,
-        0.205459
+        0.023881,
+        0.204135,
+        0.07982,
+        0.238673,
+        0.186446
       ],
       "index_values": [
-        162.557,
         165.155,
         165.315,
         165.625,
@@ -944,10 +943,11 @@
         167.232,
         167.449,
         167.496,
-        167.54,
-        167.781,
-        167.917,
-        168.262
+        167.536,
+        167.878,
+        168.012,
+        168.413,
+        168.727
       ]
     },
     {
@@ -962,7 +962,6 @@
       "available": true,
       "series_title": "PPI Commodity data for Software publishing-Application software publishing, game software, not seasonally adjusted",
       "values": [
-        0.158826,
         5.874559,
         1.843622,
         -5.701653,
@@ -971,12 +970,12 @@
         4.580546,
         -0.389915,
         0.985254,
-        -0.012231,
-        0.150551,
-        -3.710211
+        -0.006586,
+        0.086562,
+        -1.121515,
+        -0.305188
       ],
       "index_values": [
-        95.854,
         101.485,
         103.356,
         97.463,
@@ -985,9 +984,10 @@
         105.664,
         105.252,
         106.289,
-        106.276,
-        106.436,
-        102.487
+        106.282,
+        106.374,
+        105.181,
+        104.86
       ]
     },
     {
@@ -1002,7 +1002,6 @@
       "available": true,
       "series_title": "PPI Commodity data for Data processing and related services-Hosting, ASP and other IT infrastructure provisioning services, not seasonally adjusted",
       "values": [
-        -1.98795,
         0.703393,
         0.265808,
         -0.234997,
@@ -1013,10 +1012,10 @@
         1.953308,
         3.751223,
         -1.202557,
-        -0.401722
+        0.394506,
+        -1.773891
       ],
       "index_values": [
-        118.426,
         119.259,
         119.576,
         119.295,
@@ -1027,7 +1026,8 @@
         121.667,
         126.231,
         124.713,
-        124.212
+        125.205,
+        122.984
       ]
     }
   ],
@@ -1043,7 +1043,6 @@
     "available": true,
     "series_title": "Weighted impact estimated from selected PPI components",
     "values": [
-      0.011408,
       0.018492,
       0.250304,
       0.019816,
@@ -1051,199 +1050,14 @@
       0.047454,
       0.04856,
       0.077094,
-      -0.01639,
-      0.045151,
-      0.03724,
-      0.095779
+      -0.011037,
+      0.045233,
+      0.034999,
+      0.106028,
+      0.001884
     ],
     "unit": "percentage_point",
     "calculation_details": [
-      {
-        "period": "2025-11",
-        "result": 0.011408,
-        "unit": "percentage_point",
-        "complete": true,
-        "available_weight": 21.152,
-        "total_weight": 21.152,
-        "components": [
-          {
-            "name": "PPI for hospitals.",
-            "series_id": "PCU622---622---",
-            "seasonality": "NSA",
-            "ppi_mom": 0.220578,
-            "pce_weight": 8.602,
-            "contribution": 0.01897412
-          },
-          {
-            "name": "PPI for nursing care facilities.",
-            "series_id": "PCU623110623110",
-            "seasonality": "NSA",
-            "ppi_mom": 0.193517,
-            "pce_weight": 1.445,
-            "contribution": 0.00279632
-          },
-          {
-            "name": "PPI for offices of physicians.",
-            "series_id": "PCU6211--6211--",
-            "seasonality": "NSA",
-            "ppi_mom": -0.002011,
-            "pce_weight": 4.493,
-            "contribution": -9.035e-05
-          },
-          {
-            "name": "PPI for home health care services.",
-            "series_id": "PCU62161-62161-",
-            "seasonality": "NSA",
-            "ppi_mom": 0.0,
-            "pce_weight": 1.132,
-            "contribution": 0.0
-          },
-          {
-            "name": "PPI for medical laboratories",
-            "series_id": "PCU6215116215112",
-            "seasonality": "NSA",
-            "ppi_mom": 0.0,
-            "pce_weight": 0.1425,
-            "contribution": 0.0
-          },
-          {
-            "name": "PPI for diagnostic imaging centers.",
-            "series_id": "PCU6215126215124",
-            "seasonality": "NSA",
-            "ppi_mom": 0.0,
-            "pce_weight": 0.1425,
-            "contribution": 0.0
-          },
-          {
-            "name": "PPI for brokerage services, equities, and ETFs.",
-            "series_id": "PCU5231505231501011",
-            "seasonality": "NSA",
-            "ppi_mom": 0.759945,
-            "pce_weight": 0.042,
-            "contribution": 0.00031918
-          },
-          {
-            "name": "PPI for brokerage services, all other securities.",
-            "series_id": "PCU5231505231501012",
-            "seasonality": "NSA",
-            "ppi_mom": -0.018751,
-            "pce_weight": 0.042,
-            "contribution": -7.88e-06
-          },
-          {
-            "name": "PPI for dealer transactions, debt securities and all other trading.",
-            "series_id": "PCU5231505231502012",
-            "seasonality": "NSA",
-            "ppi_mom": -4.486591,
-            "pce_weight": 0.05,
-            "contribution": -0.0022433
-          },
-          {
-            "name": "PPI for dealer transactions, equity securities.",
-            "series_id": "PCU5231505231502011",
-            "seasonality": "NSA",
-            "ppi_mom": -0.529981,
-            "pce_weight": 0.024,
-            "contribution": -0.0001272
-          },
-          {
-            "name": "PPI for other securities related services including margin lending and mutual fund sales.",
-            "series_id": "PCU523150523150102",
-            "seasonality": "NSA",
-            "ppi_mom": -0.294649,
-            "pce_weight": 0.052,
-            "contribution": -0.00015322
-          },
-          {
-            "name": "PPI for commercial bank trust services.",
-            "series_id": "PCU5221105221103",
-            "seasonality": "NSA",
-            "ppi_mom": 21.218637,
-            "pce_weight": 0.116,
-            "contribution": 0.02461362
-          },
-          {
-            "name": "PPI for direct health and medical insurance carriers.",
-            "series_id": "PCU524114524114",
-            "seasonality": "NSA",
-            "ppi_mom": 0.004094,
-            "pce_weight": 1.295,
-            "contribution": 5.302e-05
-          },
-          {
-            "name": "PPI for workers’ compensation insurance.",
-            "series_id": "PCU5241265241266",
-            "seasonality": "NSA",
-            "ppi_mom": -0.299383,
-            "pce_weight": 0.19,
-            "contribution": -0.00056883
-          },
-          {
-            "name": "PPI for private passenger auto insurance.",
-            "series_id": "PCU5241265241261",
-            "seasonality": "NSA",
-            "ppi_mom": 0.344735,
-            "pce_weight": 0.581,
-            "contribution": 0.00200291
-          },
-          {
-            "name": "PPI for homeowners’ insurance.",
-            "series_id": "PCU9241269241262",
-            "seasonality": "NSA",
-            "ppi_mom": 0.043172,
-            "pce_weight": 0.104,
-            "contribution": 4.49e-05
-          },
-          {
-            "name": "PPI for domestic scheduled passenger air transportation.",
-            "series_id": "PCU4811114811111",
-            "seasonality": "NSA",
-            "ppi_mom": -2.397884,
-            "pce_weight": 1.04,
-            "contribution": -0.02493799
-          },
-          {
-            "name": "PPI for legal services.",
-            "series_id": "WPU45110101",
-            "seasonality": "NSA",
-            "ppi_mom": -0.247831,
-            "pce_weight": 0.848,
-            "contribution": -0.00210161
-          },
-          {
-            "name": "PPI for employment placement agencies - primary services.",
-            "series_id": "PCU5613805613802",
-            "seasonality": "NSA",
-            "ppi_mom": 1.668128,
-            "pce_weight": 0.009,
-            "contribution": 0.00015013
-          },
-          {
-            "name": "PPI for apparel",
-            "series_id": "WPU0381",
-            "seasonality": "NSA",
-            "ppi_mom": 0.020305,
-            "pce_weight": 0.002,
-            "contribution": 4.1e-07
-          },
-          {
-            "name": "PPI for game software publishing",
-            "series_id": "WPU342104",
-            "seasonality": "NSA",
-            "ppi_mom": 0.158826,
-            "pce_weight": 0.4,
-            "contribution": 0.0006353
-          },
-          {
-            "name": "PPI for hosting, ASP (active server pages); and other IT (information technology) infrastructure provisioning services",
-            "series_id": "WPU381101",
-            "seasonality": "NSA",
-            "ppi_mom": -1.98795,
-            "pce_weight": 0.4,
-            "contribution": -0.0079518
-          }
-        ]
-      },
       {
         "period": "2025-12",
         "result": 0.018492,
@@ -2548,7 +2362,7 @@
       },
       {
         "period": "2026-07",
-        "result": -0.01639,
+        "result": -0.011037,
         "unit": "percentage_point",
         "complete": true,
         "available_weight": 21.152,
@@ -2566,17 +2380,17 @@
             "name": "PPI for nursing care facilities.",
             "series_id": "PCU623110623110",
             "seasonality": "NSA",
-            "ppi_mom": 0.367521,
+            "ppi_mom": 0.361446,
             "pce_weight": 1.445,
-            "contribution": 0.00531068
+            "contribution": 0.00522289
           },
           {
             "name": "PPI for offices of physicians.",
             "series_id": "PCU6211--6211--",
             "seasonality": "NSA",
-            "ppi_mom": -0.023857,
+            "ppi_mom": 0.087476,
             "pce_weight": 4.493,
-            "contribution": -0.0010719
+            "contribution": 0.0039303
           },
           {
             "name": "PPI for home health care services.",
@@ -2638,9 +2452,9 @@
             "name": "PPI for other securities related services including margin lending and mutual fund sales.",
             "series_id": "PCU523150523150102",
             "seasonality": "NSA",
-            "ppi_mom": 0.315152,
+            "ppi_mom": 0.32255,
             "pce_weight": 0.052,
-            "contribution": 0.00016388
+            "contribution": 0.00016773
           },
           {
             "name": "PPI for commercial bank trust services.",
@@ -2654,9 +2468,9 @@
             "name": "PPI for direct health and medical insurance carriers.",
             "series_id": "PCU524114524114",
             "seasonality": "NSA",
-            "ppi_mom": 0.328456,
+            "ppi_mom": 0.360917,
             "pce_weight": 1.295,
-            "contribution": 0.00425351
+            "contribution": 0.00467388
           },
           {
             "name": "PPI for workers’ compensation insurance.",
@@ -2670,9 +2484,9 @@
             "name": "PPI for private passenger auto insurance.",
             "series_id": "PCU5241265241261",
             "seasonality": "NSA",
-            "ppi_mom": -0.033977,
+            "ppi_mom": -0.031521,
             "pce_weight": 0.581,
-            "contribution": -0.00019741
+            "contribution": -0.00018314
           },
           {
             "name": "PPI for homeowners’ insurance.",
@@ -2710,9 +2524,9 @@
             "name": "PPI for apparel",
             "series_id": "WPU0381",
             "seasonality": "NSA",
-            "ppi_mom": 0.026269,
+            "ppi_mom": 0.023881,
             "pce_weight": 0.002,
-            "contribution": 5.3e-07
+            "contribution": 4.8e-07
           },
           {
             "name": "PPI for game software publishing",
@@ -2734,7 +2548,7 @@
       },
       {
         "period": "2026-08",
-        "result": 0.045151,
+        "result": 0.045233,
         "unit": "percentage_point",
         "complete": true,
         "available_weight": 21.152,
@@ -2752,17 +2566,17 @@
             "name": "PPI for nursing care facilities.",
             "series_id": "PCU623110623110",
             "seasonality": "NSA",
-            "ppi_mom": 0.012441,
+            "ppi_mom": 0.015805,
             "pce_weight": 1.445,
-            "contribution": 0.00017977
+            "contribution": 0.00022838
           },
           {
             "name": "PPI for offices of physicians.",
             "series_id": "PCU6211--6211--",
             "seasonality": "NSA",
-            "ppi_mom": 0.008617,
+            "ppi_mom": 0.008608,
             "pce_weight": 4.493,
-            "contribution": 0.00038716
+            "contribution": 0.00038676
           },
           {
             "name": "PPI for home health care services.",
@@ -2824,9 +2638,9 @@
             "name": "PPI for other securities related services including margin lending and mutual fund sales.",
             "series_id": "PCU523150523150102",
             "seasonality": "NSA",
-            "ppi_mom": 0.287613,
+            "ppi_mom": 0.305782,
             "pce_weight": 0.052,
-            "contribution": 0.00014956
+            "contribution": 0.00015901
           },
           {
             "name": "PPI for commercial bank trust services.",
@@ -2856,9 +2670,9 @@
             "name": "PPI for private passenger auto insurance.",
             "series_id": "PCU5241265241261",
             "seasonality": "NSA",
-            "ppi_mom": 0.028256,
+            "ppi_mom": 0.028255,
             "pce_weight": 0.581,
-            "contribution": 0.00016417
+            "contribution": 0.00016416
           },
           {
             "name": "PPI for homeowners’ insurance.",
@@ -2896,17 +2710,17 @@
             "name": "PPI for apparel",
             "series_id": "WPU0381",
             "seasonality": "NSA",
-            "ppi_mom": 0.143846,
+            "ppi_mom": 0.204135,
             "pce_weight": 0.002,
-            "contribution": 2.88e-06
+            "contribution": 4.08e-06
           },
           {
             "name": "PPI for game software publishing",
             "series_id": "WPU342104",
             "seasonality": "NSA",
-            "ppi_mom": -0.012231,
+            "ppi_mom": -0.006586,
             "pce_weight": 0.4,
-            "contribution": -4.892e-05
+            "contribution": -2.634e-05
           },
           {
             "name": "PPI for hosting, ASP (active server pages); and other IT (information technology) infrastructure provisioning services",
@@ -2920,7 +2734,7 @@
       },
       {
         "period": "2026-09",
-        "result": 0.03724,
+        "result": 0.034999,
         "unit": "percentage_point",
         "complete": true,
         "available_weight": 21.152,
@@ -2930,25 +2744,25 @@
             "name": "PPI for hospitals.",
             "series_id": "PCU622---622---",
             "seasonality": "NSA",
-            "ppi_mom": 0.009107,
+            "ppi_mom": -0.000396,
             "pce_weight": 8.602,
-            "contribution": 0.00078338
+            "contribution": -3.406e-05
           },
           {
             "name": "PPI for nursing care facilities.",
             "series_id": "PCU623110623110",
             "seasonality": "NSA",
-            "ppi_mom": 0.239715,
+            "ppi_mom": 0.188617,
             "pce_weight": 1.445,
-            "contribution": 0.00346388
+            "contribution": 0.00272552
           },
           {
             "name": "PPI for offices of physicians.",
             "series_id": "PCU6211--6211--",
             "seasonality": "NSA",
-            "ppi_mom": 0.000663,
+            "ppi_mom": 0.000662,
             "pce_weight": 4.493,
-            "contribution": 2.979e-05
+            "contribution": 2.974e-05
           },
           {
             "name": "PPI for home health care services.",
@@ -2978,17 +2792,17 @@
             "name": "PPI for brokerage services, equities, and ETFs.",
             "series_id": "PCU5231505231501011",
             "seasonality": "NSA",
-            "ppi_mom": 0.297759,
+            "ppi_mom": 0.63905,
             "pce_weight": 0.042,
-            "contribution": 0.00012506
+            "contribution": 0.0002684
           },
           {
             "name": "PPI for brokerage services, all other securities.",
             "series_id": "PCU5231505231501012",
             "seasonality": "NSA",
-            "ppi_mom": 0.124769,
+            "ppi_mom": 0.05973,
             "pce_weight": 0.042,
-            "contribution": 5.24e-05
+            "contribution": 2.509e-05
           },
           {
             "name": "PPI for dealer transactions, debt securities and all other trading.",
@@ -3010,9 +2824,9 @@
             "name": "PPI for other securities related services including margin lending and mutual fund sales.",
             "series_id": "PCU523150523150102",
             "seasonality": "NSA",
-            "ppi_mom": 0.010295,
+            "ppi_mom": -0.857206,
             "pce_weight": 0.052,
-            "contribution": 5.35e-06
+            "contribution": -0.00044575
           },
           {
             "name": "PPI for commercial bank trust services.",
@@ -3026,9 +2840,9 @@
             "name": "PPI for direct health and medical insurance carriers.",
             "series_id": "PCU524114524114",
             "seasonality": "NSA",
-            "ppi_mom": 0.050661,
+            "ppi_mom": 0.05107,
             "pce_weight": 1.295,
-            "contribution": 0.00065606
+            "contribution": 0.00066136
           },
           {
             "name": "PPI for workers’ compensation insurance.",
@@ -3042,25 +2856,25 @@
             "name": "PPI for private passenger auto insurance.",
             "series_id": "PCU5241265241261",
             "seasonality": "NSA",
-            "ppi_mom": -0.076965,
+            "ppi_mom": -0.075735,
             "pce_weight": 0.581,
-            "contribution": -0.00044717
+            "contribution": -0.00044002
           },
           {
             "name": "PPI for homeowners’ insurance.",
             "series_id": "PCU9241269241262",
             "seasonality": "NSA",
-            "ppi_mom": 0.061917,
+            "ppi_mom": 0.060844,
             "pce_weight": 0.104,
-            "contribution": 6.439e-05
+            "contribution": 6.328e-05
           },
           {
             "name": "PPI for domestic scheduled passenger air transportation.",
             "series_id": "PCU4811114811111",
             "seasonality": "NSA",
-            "ppi_mom": 4.090611,
+            "ppi_mom": 4.080528,
             "pce_weight": 1.04,
-            "contribution": 0.04254235
+            "contribution": 0.04243749
           },
           {
             "name": "PPI for legal services.",
@@ -3074,25 +2888,25 @@
             "name": "PPI for employment placement agencies - primary services.",
             "series_id": "PCU5613805613802",
             "seasonality": "NSA",
-            "ppi_mom": -0.137359,
+            "ppi_mom": -0.136717,
             "pce_weight": 0.009,
-            "contribution": -1.236e-05
+            "contribution": -1.23e-05
           },
           {
             "name": "PPI for apparel",
             "series_id": "WPU0381",
             "seasonality": "NSA",
-            "ppi_mom": 0.081058,
+            "ppi_mom": 0.07982,
             "pce_weight": 0.002,
-            "contribution": 1.62e-06
+            "contribution": 1.6e-06
           },
           {
             "name": "PPI for game software publishing",
             "series_id": "WPU342104",
             "seasonality": "NSA",
-            "ppi_mom": 0.150551,
+            "ppi_mom": 0.086562,
             "pce_weight": 0.4,
-            "contribution": 0.0006022
+            "contribution": 0.00034625
           },
           {
             "name": "PPI for hosting, ASP (active server pages); and other IT (information technology) infrastructure provisioning services",
@@ -3106,7 +2920,7 @@
       },
       {
         "period": "2026-10",
-        "result": 0.095779,
+        "result": 0.106028,
         "unit": "percentage_point",
         "complete": true,
         "available_weight": 21.152,
@@ -3116,33 +2930,33 @@
             "name": "PPI for hospitals.",
             "series_id": "PCU622---622---",
             "seasonality": "NSA",
-            "ppi_mom": 0.677011,
+            "ppi_mom": 0.656881,
             "pce_weight": 8.602,
-            "contribution": 0.05823649
+            "contribution": 0.0565049
           },
           {
             "name": "PPI for nursing care facilities.",
             "series_id": "PCU623110623110",
             "seasonality": "NSA",
-            "ppi_mom": 0.49975,
+            "ppi_mom": 0.457735,
             "pce_weight": 1.445,
-            "contribution": 0.00722139
+            "contribution": 0.00661427
           },
           {
             "name": "PPI for offices of physicians.",
             "series_id": "PCU6211--6211--",
             "seasonality": "NSA",
-            "ppi_mom": 0.044407,
+            "ppi_mom": 0.04502,
             "pce_weight": 4.493,
-            "contribution": 0.00199521
+            "contribution": 0.00202275
           },
           {
             "name": "PPI for home health care services.",
             "series_id": "PCU62161-62161-",
             "seasonality": "NSA",
-            "ppi_mom": 0.247804,
+            "ppi_mom": 0.287568,
             "pce_weight": 1.132,
-            "contribution": 0.00280514
+            "contribution": 0.00325527
           },
           {
             "name": "PPI for medical laboratories",
@@ -3156,25 +2970,25 @@
             "name": "PPI for diagnostic imaging centers.",
             "series_id": "PCU6215126215124",
             "seasonality": "NSA",
-            "ppi_mom": -0.051888,
+            "ppi_mom": 0.0,
             "pce_weight": 0.1425,
-            "contribution": -7.394e-05
+            "contribution": 0.0
           },
           {
             "name": "PPI for brokerage services, equities, and ETFs.",
             "series_id": "PCU5231505231501011",
             "seasonality": "NSA",
-            "ppi_mom": 0.0,
+            "ppi_mom": 1.39456,
             "pce_weight": 0.042,
-            "contribution": 0.0
+            "contribution": 0.00058572
           },
           {
             "name": "PPI for brokerage services, all other securities.",
             "series_id": "PCU5231505231501012",
             "seasonality": "NSA",
-            "ppi_mom": 0.0,
+            "ppi_mom": -0.566433,
             "pce_weight": 0.042,
-            "contribution": 0.0
+            "contribution": -0.0002379
           },
           {
             "name": "PPI for dealer transactions, debt securities and all other trading.",
@@ -3196,25 +3010,25 @@
             "name": "PPI for other securities related services including margin lending and mutual fund sales.",
             "series_id": "PCU523150523150102",
             "seasonality": "NSA",
-            "ppi_mom": 1.000961,
+            "ppi_mom": 1.095973,
             "pce_weight": 0.052,
-            "contribution": 0.0005205
+            "contribution": 0.00056991
           },
           {
             "name": "PPI for commercial bank trust services.",
             "series_id": "PCU5221105221103",
             "seasonality": "NSA",
-            "ppi_mom": 0.0,
+            "ppi_mom": -0.020626,
             "pce_weight": 0.116,
-            "contribution": 0.0
+            "contribution": -2.393e-05
           },
           {
             "name": "PPI for direct health and medical insurance carriers.",
             "series_id": "PCU524114524114",
             "seasonality": "NSA",
-            "ppi_mom": 0.023828,
+            "ppi_mom": 0.029776,
             "pce_weight": 1.295,
-            "contribution": 0.00030857
+            "contribution": 0.0003856
           },
           {
             "name": "PPI for workers’ compensation insurance.",
@@ -3244,49 +3058,235 @@
             "name": "PPI for domestic scheduled passenger air transportation.",
             "series_id": "PCU4811114811111",
             "seasonality": "NSA",
-            "ppi_mom": 3.620707,
+            "ppi_mom": 3.459308,
             "pce_weight": 1.04,
-            "contribution": 0.03765535
+            "contribution": 0.0359768
           },
           {
             "name": "PPI for legal services.",
             "series_id": "WPU45110101",
             "seasonality": "NSA",
-            "ppi_mom": 0.309418,
+            "ppi_mom": 0.3104,
             "pce_weight": 0.848,
-            "contribution": 0.00262386
+            "contribution": 0.00263219
           },
           {
             "name": "PPI for employment placement agencies - primary services.",
             "series_id": "PCU5613805613802",
             "seasonality": "NSA",
-            "ppi_mom": 0.382435,
+            "ppi_mom": -2.78308,
             "pce_weight": 0.009,
-            "contribution": 3.442e-05
+            "contribution": -0.00025048
           },
           {
             "name": "PPI for apparel",
             "series_id": "WPU0381",
             "seasonality": "NSA",
-            "ppi_mom": 0.205459,
+            "ppi_mom": 0.238673,
             "pce_weight": 0.002,
-            "contribution": 4.11e-06
+            "contribution": 4.77e-06
           },
           {
             "name": "PPI for game software publishing",
             "series_id": "WPU342104",
             "seasonality": "NSA",
-            "ppi_mom": -3.710211,
+            "ppi_mom": -1.121515,
             "pce_weight": 0.4,
-            "contribution": -0.01484084
+            "contribution": -0.00448606
           },
           {
             "name": "PPI for hosting, ASP (active server pages); and other IT (information technology) infrastructure provisioning services",
             "series_id": "WPU381101",
             "seasonality": "NSA",
-            "ppi_mom": -0.401722,
+            "ppi_mom": 0.394506,
             "pce_weight": 0.4,
-            "contribution": -0.00160689
+            "contribution": 0.00157802
+          }
+        ]
+      },
+      {
+        "period": "2026-11",
+        "result": 0.001884,
+        "unit": "percentage_point",
+        "complete": true,
+        "available_weight": 21.152,
+        "total_weight": 21.152,
+        "components": [
+          {
+            "name": "PPI for hospitals.",
+            "series_id": "PCU622---622---",
+            "seasonality": "NSA",
+            "ppi_mom": -0.055465,
+            "pce_weight": 8.602,
+            "contribution": -0.0047711
+          },
+          {
+            "name": "PPI for nursing care facilities.",
+            "series_id": "PCU623110623110",
+            "seasonality": "NSA",
+            "ppi_mom": 0.019375,
+            "pce_weight": 1.445,
+            "contribution": 0.00027997
+          },
+          {
+            "name": "PPI for offices of physicians.",
+            "series_id": "PCU6211--6211--",
+            "seasonality": "NSA",
+            "ppi_mom": 0.01125,
+            "pce_weight": 4.493,
+            "contribution": 0.00050546
+          },
+          {
+            "name": "PPI for home health care services.",
+            "series_id": "PCU62161-62161-",
+            "seasonality": "NSA",
+            "ppi_mom": 0.001149,
+            "pce_weight": 1.132,
+            "contribution": 1.301e-05
+          },
+          {
+            "name": "PPI for medical laboratories",
+            "series_id": "PCU6215116215112",
+            "seasonality": "NSA",
+            "ppi_mom": 0.0,
+            "pce_weight": 0.1425,
+            "contribution": 0.0
+          },
+          {
+            "name": "PPI for diagnostic imaging centers.",
+            "series_id": "PCU6215126215124",
+            "seasonality": "NSA",
+            "ppi_mom": 0.0,
+            "pce_weight": 0.1425,
+            "contribution": 0.0
+          },
+          {
+            "name": "PPI for brokerage services, equities, and ETFs.",
+            "series_id": "PCU5231505231501011",
+            "seasonality": "NSA",
+            "ppi_mom": 1.511894,
+            "pce_weight": 0.042,
+            "contribution": 0.000635
+          },
+          {
+            "name": "PPI for brokerage services, all other securities.",
+            "series_id": "PCU5231505231501012",
+            "seasonality": "NSA",
+            "ppi_mom": 0.130742,
+            "pce_weight": 0.042,
+            "contribution": 5.491e-05
+          },
+          {
+            "name": "PPI for dealer transactions, debt securities and all other trading.",
+            "series_id": "PCU5231505231502012",
+            "seasonality": "NSA",
+            "ppi_mom": 4.529947,
+            "pce_weight": 0.05,
+            "contribution": 0.00226497
+          },
+          {
+            "name": "PPI for dealer transactions, equity securities.",
+            "series_id": "PCU5231505231502011",
+            "seasonality": "NSA",
+            "ppi_mom": 19.865025,
+            "pce_weight": 0.024,
+            "contribution": 0.00476761
+          },
+          {
+            "name": "PPI for other securities related services including margin lending and mutual fund sales.",
+            "series_id": "PCU523150523150102",
+            "seasonality": "NSA",
+            "ppi_mom": -1.754986,
+            "pce_weight": 0.052,
+            "contribution": -0.00091259
+          },
+          {
+            "name": "PPI for commercial bank trust services.",
+            "series_id": "PCU5221105221103",
+            "seasonality": "NSA",
+            "ppi_mom": 0.853486,
+            "pce_weight": 0.116,
+            "contribution": 0.00099004
+          },
+          {
+            "name": "PPI for direct health and medical insurance carriers.",
+            "series_id": "PCU524114524114",
+            "seasonality": "NSA",
+            "ppi_mom": 0.0,
+            "pce_weight": 1.295,
+            "contribution": 0.0
+          },
+          {
+            "name": "PPI for workers’ compensation insurance.",
+            "series_id": "PCU5241265241266",
+            "seasonality": "NSA",
+            "ppi_mom": 0.365848,
+            "pce_weight": 0.19,
+            "contribution": 0.00069511
+          },
+          {
+            "name": "PPI for private passenger auto insurance.",
+            "series_id": "PCU5241265241261",
+            "seasonality": "NSA",
+            "ppi_mom": -0.143369,
+            "pce_weight": 0.581,
+            "contribution": -0.00083297
+          },
+          {
+            "name": "PPI for homeowners’ insurance.",
+            "series_id": "PCU9241269241262",
+            "seasonality": "NSA",
+            "ppi_mom": -0.00465,
+            "pce_weight": 0.104,
+            "contribution": -4.84e-06
+          },
+          {
+            "name": "PPI for domestic scheduled passenger air transportation.",
+            "series_id": "PCU4811114811111",
+            "seasonality": "NSA",
+            "ppi_mom": 0.014657,
+            "pce_weight": 1.04,
+            "contribution": 0.00015243
+          },
+          {
+            "name": "PPI for legal services.",
+            "series_id": "WPU45110101",
+            "seasonality": "NSA",
+            "ppi_mom": 0.749119,
+            "pce_weight": 0.848,
+            "contribution": 0.00635253
+          },
+          {
+            "name": "PPI for employment placement agencies - primary services.",
+            "series_id": "PCU5613805613802",
+            "seasonality": "NSA",
+            "ppi_mom": 0.083304,
+            "pce_weight": 0.009,
+            "contribution": 7.5e-06
+          },
+          {
+            "name": "PPI for apparel",
+            "series_id": "WPU0381",
+            "seasonality": "NSA",
+            "ppi_mom": 0.186446,
+            "pce_weight": 0.002,
+            "contribution": 3.73e-06
+          },
+          {
+            "name": "PPI for game software publishing",
+            "series_id": "WPU342104",
+            "seasonality": "NSA",
+            "ppi_mom": -0.305188,
+            "pce_weight": 0.4,
+            "contribution": -0.00122075
+          },
+          {
+            "name": "PPI for hosting, ASP (active server pages); and other IT (information technology) infrastructure provisioning services",
+            "series_id": "WPU381101",
+            "seasonality": "NSA",
+            "ppi_mom": -1.773891,
+            "pce_weight": 0.4,
+            "contribution": -0.00709556
           }
         ]
       }
@@ -3299,7 +3299,6 @@
       "name": "醫療",
       "pce_weight": 15.957,
       "values": [
-        0.02168,
         -0.032632,
         0.109307,
         0.007674,
@@ -3307,10 +3306,11 @@
         0.01501,
         0.017918,
         0.063509,
-        0.005265,
-        0.01917,
-        0.004277,
-        0.070184
+        0.010179,
+        0.019218,
+        0.002721,
+        0.068397,
+        -0.003973
       ],
       "unit": "percentage_point"
     },
@@ -3320,7 +3320,6 @@
       "name": "投管",
       "pce_weight": 1.794,
       "values": [
-        0.022719,
         0.010207,
         0.043593,
         0.017782,
@@ -3328,10 +3327,11 @@
         -0.025935,
         0.088009,
         0.011993,
-        0.103625,
-        -0.025393,
-        0.016041,
-        0.008943
+        0.109817,
+        -0.025733,
+        0.014135,
+        -0.004675,
+        -0.001235
       ],
       "unit": "percentage_point"
     },
@@ -3341,7 +3341,6 @@
       "name": "金融（不含投管）",
       "pce_weight": 0.326,
       "values": [
-        0.022401,
         0.001937,
         -0.001301,
         0.006609,
@@ -3349,10 +3348,11 @@
         0.000908,
         0.004539,
         -0.002314,
-        -0.001095,
-        0.008389,
-        -0.00155,
-        0.001329
+        -0.001091,
+        0.008399,
+        -0.001885,
+        0.001702,
+        0.0078
       ],
       "unit": "percentage_point"
     },
@@ -3362,7 +3362,6 @@
       "name": "保險",
       "pce_weight": 2.17,
       "values": [
-        0.001532,
         0.000339,
         0.082797,
         0.000799,
@@ -3370,10 +3369,11 @@
         -0.000736,
         -0.001099,
         -0.000425,
-        0.004278,
+        0.004713,
         0.000187,
-        -0.000749,
-        0.000396
+        -0.000737,
+        0.000473,
+        -0.000143
       ],
       "unit": "percentage_point"
     },
@@ -3383,7 +3383,6 @@
       "name": "運輸",
       "pce_weight": 1.04,
       "values": [
-        -0.024938,
         0.027654,
         0.011125,
         0.014112,
@@ -3393,8 +3392,9 @@
         0.018165,
         -0.030906,
         -0.004359,
-        0.042542,
-        0.037655
+        0.042437,
+        0.035977,
+        0.000152
       ],
       "unit": "percentage_point"
     },
@@ -3404,7 +3404,6 @@
       "name": "法律",
       "pce_weight": 0.848,
       "values": [
-        -0.002102,
         -0.005196,
         0.039805,
         0.014399,
@@ -3415,7 +3414,8 @@
         -0.005916,
         0.006958,
         -0.003063,
-        0.002624
+        0.002632,
+        0.006353
       ],
       "unit": "percentage_point"
     },
@@ -3425,7 +3425,6 @@
       "name": "其他",
       "pce_weight": 0.011,
       "values": [
-        0.000151,
         7.9e-05,
         0.000134,
         -3.2e-05,
@@ -3434,9 +3433,10 @@
         5.1e-05,
         -2.7e-05,
         0.00023,
-        -0.00015,
+        -0.000149,
         -1.1e-05,
-        3.9e-05
+        -0.000246,
+        1.1e-05
       ],
       "unit": "percentage_point"
     },
@@ -3446,7 +3446,6 @@
       "name": "軟體",
       "pce_weight": 0.8,
       "values": [
-        -0.007316,
         0.026312,
         0.008438,
         -0.023747,
@@ -3455,9 +3454,10 @@
         0.02314,
         -9e-05,
         0.011754,
-        0.014956,
-        -0.004208,
-        -0.016448
+        0.014979,
+        -0.004464,
+        -0.002908,
+        -0.008316
       ],
       "unit": "percentage_point"
     }
