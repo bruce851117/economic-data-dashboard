@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T20:26:49.471922+00:00",
+  "updated_at_utc": "2026-12-23T19:59:21.520862+00:00",
   "series": {
     "就業-就業（人數，千人）|非農": {
       "2023-01": 154776.0,
@@ -9538,10 +9538,11 @@
       "2026-04": 2.171,
       "2026-05": 2.661,
       "2026-06": 2.685,
-      "2026-07": 2.379,
-      "2026-08": 2.782,
-      "2026-09": 2.725,
-      "2026-10": 2.504
+      "2026-07": 2.337,
+      "2026-08": 2.722,
+      "2026-09": 2.668,
+      "2026-10": 2.366,
+      "2026-11": 2.542
     },
     "消費|disposable personal income": {
       "2023-01": 20114.1,
@@ -9586,10 +9587,11 @@
       "2026-04": 23808.8,
       "2026-05": 23982.6,
       "2026-06": 24037.5,
-      "2026-07": 24128.9,
-      "2026-08": 24219.5,
-      "2026-09": 24295.6,
-      "2026-10": 24496.0
+      "2026-07": 24141.1,
+      "2026-08": 24234.5,
+      "2026-09": 24304.1,
+      "2026-10": 24501.6,
+      "2026-11": 24587.2
     },
     "消費|Personal Outlays": {
       "2023-01": 19102.0,
@@ -9634,10 +9636,11 @@
       "2026-04": 22764.2,
       "2026-05": 22943.2,
       "2026-06": 23020.1,
-      "2026-07": 23073.3,
-      "2026-08": 23287.0,
-      "2026-09": 23424.1,
-      "2026-10": 23493.4
+      "2026-07": 23056.7,
+      "2026-08": 23259.9,
+      "2026-09": 23396.5,
+      "2026-10": 23453.4,
+      "2026-11": 23549.4
     },
     "消費|Personal Saving": {
       "2023-01": 1012.1,
@@ -9682,10 +9685,11 @@
       "2026-04": 1044.5,
       "2026-05": 1039.4,
       "2026-06": 1017.4,
-      "2026-07": 1055.6,
-      "2026-08": 932.5,
-      "2026-09": 871.4,
-      "2026-10": 1002.7
+      "2026-07": 1084.5,
+      "2026-08": 974.6,
+      "2026-09": 907.6,
+      "2026-10": 1048.2,
+      "2026-11": 1037.8
     },
     "消費|Interest Paid": {
       "2023-01": 421.8,
@@ -9730,10 +9734,11 @@
       "2026-04": 603.7,
       "2026-05": 611.9,
       "2026-06": 620.2,
-      "2026-07": 619.6,
-      "2026-08": 619.1,
-      "2026-09": 618.6,
-      "2026-10": 623.4
+      "2026-07": 612.5,
+      "2026-08": 604.8,
+      "2026-09": 597.1,
+      "2026-10": 603.3,
+      "2026-11": 609.5
     },
     "物價|NY FED 1y通膨預期": {
       "2013-06": 3.090884447097778,
@@ -10752,7 +10757,7 @@
   },
   "errors": [
     "Atlanta Fed: 404 Client Error: Not Found for url: https://www.atlantafed.org/error",
-    "ADP: ADP Pay Insights ZIP could not be parsed; https://payinsights.adp.com/artifacts/us_wage/20261222/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261221/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261220/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261219/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261218/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261217/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261216/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261215/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261214/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261213/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261212/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261211/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261210/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261209/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261208/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html)",
+    "ADP: ADP Pay Insights ZIP could not be parsed; https://payinsights.adp.com/artifacts/us_wage/20261223/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261222/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261221/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261220/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261219/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261218/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261217/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261216/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261215/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261214/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261213/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261212/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261211/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261210/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html) | https://payinsights.adp.com/artifacts/us_wage/20261209/documents/ADP_PAY_history.zip: response is not a ZIP file (text/html)",
     "NY Fed SCE: NY Fed workbook missing sheets: Five-year ahead Infl Exp"
   ]
 }
