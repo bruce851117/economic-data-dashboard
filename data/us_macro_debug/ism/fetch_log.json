@@ -4,7 +4,7 @@
     "sector": "manufacturing",
     "requested_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/december/",
     "status_code": 200,
-    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=e91e20b7c6ab49d50c37e85d22f6b5639a22945463cd5970a3aa420a475aad85de305761478470f6a81fd088de195de105066d7c2661163e104092044f9f9c6c849ba2f3a52c7a6d7fb286951f1905494dde543573093fbb2ba8ca4b8d8076c5631c99c5f1ed528219bc7e0bbae29a1730ed4d88fe062c8cf135e87981aeba86",
+    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=6cb9f1899473322b10cce78d14783f19ee339de8883e77ba50059d541d1fd7e5609f784a83ac9744b77c02bf0d40d0a99214c9dd755093a091298d8ca1d0302c2c3530cbd6ca0389212ea59074a26d31fc449dcea72019d7dfef1c47e8f09cc7c054799acd8edf1b207bbe8b5da804d09d44001aceba5868445491abc274a2f0",
     "content_type": "text/html",
     "response_bytes": 922,
     "status": "failed",
@@ -94,7 +94,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/september/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 86061,
+    "response_bytes": 86059,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM report does not identify September 2026"
@@ -142,7 +142,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/july/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 85918,
+    "response_bytes": 85920,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM report does not identify July 2026"
