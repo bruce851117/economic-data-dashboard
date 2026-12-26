@@ -1,6 +1,6 @@
 # 澳洲總體資料 Debug 表
 
-更新時間：2026-12-21T08:43:21.882942+00:00
+更新時間：2026-12-26T08:39:28.660904+00:00
 
 > 色階用於快速檢查近期數值。多數指標數值越高越偏紅、越低越偏綠；消費信心則反向顯示。空白代表該期尚無資料。
 
@@ -163,45 +163,199 @@
 
 | 指標 | 狀態 | 新增 | 修訂 | 官方最新期 | 官方最新值 | 錯誤 |
 |---|---|---:|---:|---|---:|---|
-| 就業新增 | OK | 1 | 21 | 2026-11 | 17.895793479998247 |  |
-| 失業率 | OK | 1 | 22 | 2026-11 | 4.83083193 |  |
-| 就業不足率 | ERROR | 0 | 0 |  |  | RuntimeError: Official ABS workbook contained no series matching all published reference values |
-| 勞動力未充分利用率 | OK | 1 | 141 | 2026-11 | 11.1127027 |  |
-| Employment Ratio | ERROR | 0 | 0 |  |  | RuntimeError: ABS series selection failed published-value verification: [{"period": "2026-04", "published": 63.7, "downloaded": 63.65944128, "difference": -0.04055871999999994, "match": true}, {"period": "2026-05", "published": 63.8, "downloaded": 63.73198203, "difference": -0.06801796999999965, "match": false}, {"period": "2026-06", "published": 64.0, "downloaded": 63.98949049, "difference": -0.010509509999998556, "match": true}, {"period": "2026-07", "published": 63.9, "downloaded": 63.81039915, "difference": -0.08960084999999651, "match": false}] |
-| 職缺 | OK | 0 | 0 | 2026-08 | 325.0 |  |
+| 就業新增 | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: LF: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| 失業率 | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: LF: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| 就業不足率 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 勞動力未充分利用率 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| Employment Ratio | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: LF: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| 職缺 | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: JV: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
 | ANZ職缺廣告 | OK | 0 | 0 | 2026-09 | 125.29980391886193 |  |
-| 時薪YoY | OK | 0 | 0 | 2026-Q3 | 3.111387678904798 |  |
-| 預計離職 | OK | 0 | 0 | 2026-Q1 | 1310.8837533 |  |
+| 時薪YoY | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 預計離職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia-detailed/mar-2026/6291017.xlsx: HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia-detailed/mar-2026/6291017.xlsx |
 | 失業預期 | OK | 0 | 0 | 2026-12 | 151.3 |  |
-| CPI YoY | OK | 0 | 0 | 2026-10 | 5.0 |  |
-| Trimmed Mean YoY | OK | 0 | 0 | 2026-10 | 3.8 |  |
-| 零售 | OK | 0 | 0 | 2026-10 | 5.3 |  |
+| CPI YoY | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: CPI: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz \| CPI_M: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| Trimmed Mean YoY | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: CPI: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz \| CPI_M: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| 零售 | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: HSI_M: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz \| MHSI: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz \| HSI: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
 | NAB企業售價 | ERROR | 0 | 0 |  |  | RuntimeError: No latest NAB product prices value parsed from dynamically discovered official release |
 | 消費信心 | OK | 0 | 0 | 2026-12 | 83.5 |  |
 | 製造業PMI | OK | 0 | 0 | 2026-12 | 45.7 |  |
 | 服務業PMI | OK | 0 | 0 | 2026-12 | 42.4 |  |
-| GDP YoY | OK | 0 | 0 | 2026-Q3 | 2.3318299042274004 |  |
-| GDP私人消費YoY | OK | 0 | 0 | 2026-Q3 | 2.185467069178104 |  |
-| GDP投資YoY | OK | 0 | 0 | 2026-Q3 | -12.849489368826383 |  |
-| 私人企業時薪ex bonus(季度) | OK | 0 | 0 | 2026-Q3 | 3.4 |  |
-| 政府時薪ex bonus(季度) | OK | 0 | 0 | 2026-Q3 | 3.9 |  |
+| GDP YoY | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: ANA_AGG: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| GDP私人消費YoY | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| GDP投資YoY | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 私人企業時薪ex bonus(季度) | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 政府時薪ex bonus(季度) | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 就業新增-全職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | 就業新增-兼職 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
-| 勞參率 | OK | 1 | 142 | 2026-11 | 66.53008286 |  |
+| 勞參率 | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: LF: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
 | 工時 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
 | Indeed職缺 | OK | 0 | 0 | 2026-12 | 156.77 |  |
-| 家戶消費-Goods | OK | 0 | 0 | 2026-10 | 5.1 |  |
-| 家戶消費-Services | OK | 0 | 0 | 2026-10 | 5.8 |  |
-| 資本支出_住房 | OK | 0 | 0 | 2026-Q3 | 1.7121771217712078 |  |
-| 資本支出 設備廠房 | OK | 0 | 0 | 2026-Q3 | 23.12381834317243 |  |
-| Building Approvals YoY | OK | 0 | 0 | 2026-10 | -0.6240426618256079 |  |
-| Housing Credit月增率 房屋持有人 | OK | 1 | 1 | 2026-11 | 0.5 |  |
-| Housing Credit月增率 投資人 | OK | 1 | 2 | 2026-11 | 0.2 |  |
-| 房租季增率 | OK | 0 | 0 | 2026-Q3 | 1.0 |  |
-| Income | OK | 0 | 0 | 2026-Q3 | 644766.0 |  |
-| 利息支出等 | OK | 0 | 0 | 2026-Q3 | 44140.0 |  |
-| 所得稅 保險 | OK | 0 | 0 | 2026-Q3 | 133796.0 |  |
-| DPI | OK | 0 | 0 | 2026-Q3 | 466830.0 |  |
-| 支出 | OK | 0 | 0 | 2026-Q3 | 396196.0 |  |
-| 購買固定資本 | OK | 0 | 0 | 2026-Q3 | 48902.0 |  |
-| Net Saving | OK | 0 | 0 | 2026-Q3 | 21332.0 |  |
+| 家戶消費-Goods | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 家戶消費-Services | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 資本支出_住房 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 資本支出 設備廠房 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| Building Approvals YoY | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| Housing Credit月增率 房屋持有人 | OK | 0 | 0 | 2026-11 | 0.5 |  |
+| Housing Credit月增率 投資人 | OK | 0 | 0 | 2026-11 | 0.2 |  |
+| 房租季增率 | ERROR | 0 | 0 |  |  | RuntimeError: ABS dataflow attempts failed: CPI: HTTP 503: <!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="MobileOptimized" content="width" />
+    <meta name="HandheldFriendly" content="true" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAABSUlL/Li4u/zQ0NP8zMzP/MzMz/zMzM/8zMzP/MzMz/zMzM/8zMzP/MzMz |
+| Income | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 利息支出等 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 所得稅 保險 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| DPI | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 支出 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| 購買固定資本 | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
+| Net Saving | ERROR | 0 | 0 |  |  | RuntimeError: Official workbook discovery/download failed:  |
