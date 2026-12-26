@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:20:29.876321+00:00",
+  "generated_at": "2026-12-26T08:04:25.111559+00:00",
   "source": {
     "type": "excel_import",
     "file": "uk econ.xlsx",
@@ -323,32 +323,37 @@
         },
         {
           "date": "2025-03-01",
-          "value": 1.7623239339028096,
+          "value": 1.7339150004711756,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
         },
         {
           "date": "2025-06-01",
-          "value": 1.1420213447260075,
+          "value": 1.1165420937884418,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
         },
         {
           "date": "2025-09-01",
-          "value": 1.1528546385728422,
+          "value": 1.1336060220671573,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
         },
         {
           "date": "2025-12-01",
-          "value": 0.8015727320053623,
+          "value": 0.8537688029153001,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
         },
         {
           "date": "2026-03-01",
-          "value": 0.8426832407080864,
+          "value": 0.910210375471987,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
         },
         {
           "date": "2026-06-01",
-          "value": 1.3725994828241328,
+          "value": 1.393512288405696,
+          "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1.8313688703998299,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna"
         }
       ]
@@ -808,32 +813,37 @@
         },
         {
           "date": "2025-03-01",
-          "value": 2.906758101979867,
+          "value": 2.7143015153191064,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
         },
         {
           "date": "2025-06-01",
-          "value": 3.6547652516165208,
+          "value": 3.5082787091428314,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
         },
         {
           "date": "2025-09-01",
-          "value": 3.677944816139478,
+          "value": 3.3907889808538316,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
         },
         {
           "date": "2025-12-01",
-          "value": 3.513857518080621,
+          "value": 3.5315150935483652,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
         },
         {
           "date": "2026-03-01",
-          "value": 2.5903394312001504,
+          "value": 2.5033023202389204,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
         },
         {
           "date": "2026-06-01",
-          "value": 3.14833054972663,
+          "value": 3.3221831489264275,
+          "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 3.8840744423923823,
           "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/npqt/ukea"
         }
       ]
@@ -1063,7 +1073,7 @@
         },
         {
           "date": "2025-12-01",
-          "value": 0.0,
+          "value": 0.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
@@ -1074,6 +1084,11 @@
         {
           "date": "2026-06-01",
           "value": 0.5,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 0.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         }
       ],
@@ -1294,12 +1309,12 @@
         },
         {
           "date": "2025-03-01",
-          "value": 0.1,
+          "value": 0.3,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-06-01",
-          "value": 0.4,
+          "value": 0.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
@@ -1314,12 +1329,17 @@
         },
         {
           "date": "2026-03-01",
-          "value": 0.5,
+          "value": 0.4,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2026-06-01",
-          "value": 0.3,
+          "value": 0.4,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 0.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         }
       ],
@@ -1540,7 +1560,7 @@
         },
         {
           "date": "2025-03-01",
-          "value": 2.7,
+          "value": 2.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
@@ -1550,22 +1570,27 @@
         },
         {
           "date": "2025-09-01",
-          "value": 0.8,
+          "value": 0.6,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-12-01",
-          "value": -0.3,
+          "value": 0.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2026-03-01",
-          "value": 1.8,
+          "value": 1.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2026-06-01",
-          "value": 0.9,
+          "value": 1.2,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         }
       ],
@@ -1786,32 +1811,37 @@
         },
         {
           "date": "2025-03-01",
-          "value": 4.7,
+          "value": 4.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-06-01",
-          "value": -1.5,
+          "value": -0.9,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-09-01",
-          "value": 2.5,
+          "value": 1.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-12-01",
-          "value": -2.1,
+          "value": -1.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2026-03-01",
-          "value": 3.0,
+          "value": 3.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2026-06-01",
-          "value": 1.8,
+          "value": 1.4,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 2.4,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         }
       ],
@@ -2032,17 +2062,17 @@
         },
         {
           "date": "2025-03-01",
-          "value": -3.6,
+          "value": -3.5,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-06-01",
-          "value": 1.4,
+          "value": 1.1,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2025-09-01",
-          "value": 2.1,
+          "value": 3.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
@@ -2052,12 +2082,17 @@
         },
         {
           "date": "2026-03-01",
-          "value": 2.2,
+          "value": 1.8,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         },
         {
           "date": "2026-06-01",
-          "value": 2.5,
+          "value": 3.5,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
+        },
+        {
+          "date": "2026-09-01",
+          "value": -3.3,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv"
         }
       ],
@@ -2318,37 +2353,43 @@
         },
         {
           "date": "2025-03-01",
-          "value": 0.201613,
+          "value": 0.302419,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2025-06-01",
-          "value": 0.503018,
+          "value": 0.80402,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2025-09-01",
-          "value": -1.101101,
+          "value": -1.09671,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2025-12-01",
-          "value": 0.809717,
+          "value": 1.108871,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2026-03-01",
-          "value": 0.702811,
+          "value": 0.498504,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2026-06-01",
-          "value": 0.498504,
+          "value": 0.396825,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
+          "measure": "QoQ calculated from official ONS seasonally adjusted index"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 1.185771,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         }
@@ -2612,13 +2653,13 @@
         },
         {
           "date": "2025-03-01",
-          "value": 0.397614,
+          "value": 0.298211,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2025-06-01",
-          "value": 0.0,
+          "value": 0.099108,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
@@ -2630,19 +2671,25 @@
         },
         {
           "date": "2025-12-01",
-          "value": -0.098619,
+          "value": 0.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2026-03-01",
-          "value": 0.789733,
+          "value": 0.788955,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         },
         {
           "date": "2026-06-01",
-          "value": 0.587659,
+          "value": 0.587084,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
+          "measure": "QoQ calculated from official ONS seasonally adjusted index"
+        },
+        {
+          "date": "2026-09-01",
+          "value": 0.77821,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/qna.csv",
           "measure": "QoQ calculated from official ONS seasonally adjusted index"
         }
@@ -25156,22 +25203,22 @@
         },
         {
           "date": "2024-03-01",
-          "value": 26.5,
+          "value": 26.498,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-04-01",
-          "value": -6.747,
+          "value": -6.739,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-05-01",
-          "value": 17.859,
+          "value": 17.855,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-06-01",
-          "value": 7.972,
+          "value": 7.968,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -25246,7 +25293,7 @@
         },
         {
           "date": "2025-09-01",
-          "value": -10.863,
+          "value": -10.864,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -25281,7 +25328,7 @@
         },
         {
           "date": "2026-04-01",
-          "value": 9.111,
+          "value": 9.112,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -25291,27 +25338,32 @@
         },
         {
           "date": "2026-06-01",
-          "value": 15.258,
+          "value": 15.257,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-07-01",
-          "value": -29.442,
+          "value": -28.94,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-08-01",
-          "value": 9.901,
+          "value": 10.403,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-09-01",
-          "value": 17.427,
+          "value": 17.918,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-10-01",
-          "value": 10.791,
+          "value": 11.25,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 18.124,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         }
       ],
@@ -26038,7 +26090,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 15515.0,
+          "value": 15514.0,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 23402.0,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         }
       ],
@@ -26060,12 +26117,12 @@
       "data": [
         {
           "date": "2015-01-01",
-          "value": -2.956,
+          "value": -2.954,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2015-02-01",
-          "value": 6.578,
+          "value": 6.579,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26095,7 +26152,7 @@
         },
         {
           "date": "2015-08-01",
-          "value": 8.6,
+          "value": 8.599,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26110,7 +26167,7 @@
         },
         {
           "date": "2015-11-01",
-          "value": 9.183,
+          "value": 9.182,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26120,7 +26177,7 @@
         },
         {
           "date": "2016-01-01",
-          "value": -6.217,
+          "value": -6.216,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26130,22 +26187,22 @@
         },
         {
           "date": "2016-03-01",
-          "value": 4.921,
+          "value": 4.922,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-04-01",
-          "value": 12.182,
+          "value": 12.181,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-05-01",
-          "value": 7.248,
+          "value": 7.245,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-06-01",
-          "value": 4.882,
+          "value": 4.881,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26155,27 +26212,27 @@
         },
         {
           "date": "2016-08-01",
-          "value": 7.255,
+          "value": 7.251,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-09-01",
-          "value": 10.801,
+          "value": 10.797,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-10-01",
-          "value": 7.955,
+          "value": 7.954,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-11-01",
-          "value": 6.927,
+          "value": 6.924,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-12-01",
-          "value": 5.295,
+          "value": 5.293,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26185,47 +26242,47 @@
         },
         {
           "date": "2017-02-01",
-          "value": -0.197,
+          "value": -0.198,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-03-01",
-          "value": 2.666,
+          "value": 2.664,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-04-01",
-          "value": 12.804,
+          "value": 12.803,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-05-01",
-          "value": 7.332,
+          "value": 7.329,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-06-01",
-          "value": 6.636,
+          "value": 6.634,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-07-01",
-          "value": 0.396,
+          "value": 0.394,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-08-01",
-          "value": 5.627,
+          "value": 5.624,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-09-01",
-          "value": 10.108,
+          "value": 10.105,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-10-01",
-          "value": 8.196,
+          "value": 8.195,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26235,22 +26292,22 @@
         },
         {
           "date": "2017-12-01",
-          "value": 4.537,
+          "value": 4.538,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-01-01",
-          "value": -5.639,
+          "value": -5.637,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-02-01",
-          "value": 2.754,
+          "value": 2.756,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-03-01",
-          "value": 1.961,
+          "value": 1.956,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26265,7 +26322,7 @@
         },
         {
           "date": "2018-06-01",
-          "value": 4.077,
+          "value": 4.078,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26275,12 +26332,12 @@
         },
         {
           "date": "2018-08-01",
-          "value": 6.966,
+          "value": 6.967,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-09-01",
-          "value": 8.856,
+          "value": 8.855,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26300,17 +26357,17 @@
         },
         {
           "date": "2019-01-01",
-          "value": -10.292,
+          "value": -10.291,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-02-01",
-          "value": 2.103,
+          "value": 2.105,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-03-01",
-          "value": -0.038,
+          "value": -0.042,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26320,17 +26377,17 @@
         },
         {
           "date": "2019-05-01",
-          "value": 4.701,
+          "value": 4.702,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-06-01",
-          "value": 6.813,
+          "value": 6.811,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-07-01",
-          "value": -1.123,
+          "value": -1.124,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26340,7 +26397,7 @@
         },
         {
           "date": "2019-09-01",
-          "value": 8.732,
+          "value": 8.731,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26350,32 +26407,32 @@
         },
         {
           "date": "2019-11-01",
-          "value": 5.486,
+          "value": 5.487,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-12-01",
-          "value": 6.085,
+          "value": 6.082,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-01-01",
-          "value": -8.16,
+          "value": -8.149,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-02-01",
-          "value": 1.971,
+          "value": 1.983,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-03-01",
-          "value": 6.879,
+          "value": 6.894,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-04-01",
-          "value": 48.983,
+          "value": 48.982,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26385,7 +26442,7 @@
         },
         {
           "date": "2020-06-01",
-          "value": 32.143,
+          "value": 32.147,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26400,7 +26457,7 @@
         },
         {
           "date": "2020-09-01",
-          "value": 27.968,
+          "value": 27.97,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26415,52 +26472,52 @@
         },
         {
           "date": "2020-12-01",
-          "value": 23.915,
+          "value": 23.917,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-01-01",
-          "value": 1.263,
+          "value": 1.265,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-02-01",
-          "value": 15.491,
+          "value": 15.494,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-03-01",
-          "value": 24.843,
+          "value": 24.839,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-04-01",
-          "value": 23.167,
+          "value": 23.168,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-05-01",
-          "value": 16.776,
+          "value": 16.777,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-06-01",
-          "value": 18.358,
+          "value": 18.36,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-07-01",
-          "value": 3.947,
+          "value": 3.946,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-08-01",
-          "value": 13.543,
+          "value": 13.542,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-09-01",
-          "value": 16.422,
+          "value": 16.419,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26470,12 +26527,12 @@
         },
         {
           "date": "2021-11-01",
-          "value": 7.009,
+          "value": 7.007,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-12-01",
-          "value": 9.467,
+          "value": 9.466,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26485,12 +26542,12 @@
         },
         {
           "date": "2022-02-01",
-          "value": 6.745,
+          "value": 6.741,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-03-01",
-          "value": 5.19,
+          "value": 5.193,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26500,7 +26557,7 @@
         },
         {
           "date": "2022-05-01",
-          "value": 8.459,
+          "value": 8.461,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26510,17 +26567,17 @@
         },
         {
           "date": "2022-07-01",
-          "value": 0.285,
+          "value": 0.286,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-08-01",
-          "value": 7.549,
+          "value": 7.554,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-09-01",
-          "value": 15.036,
+          "value": 15.032,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26530,242 +26587,247 @@
         },
         {
           "date": "2022-11-01",
-          "value": 15.241,
+          "value": 15.243,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-12-01",
-          "value": 15.627,
+          "value": 15.625,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-01-01",
-          "value": -8.884,
+          "value": -8.882,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-02-01",
-          "value": 10.66,
+          "value": 10.662,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-03-01",
-          "value": 17.311,
+          "value": 17.312,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-04-01",
-          "value": 20.233,
+          "value": 20.352,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-05-01",
-          "value": 15.615,
+          "value": 15.742,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-06-01",
-          "value": 19.322,
+          "value": 19.438,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-07-01",
-          "value": 3.218,
+          "value": 3.274,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-08-01",
-          "value": 11.964,
+          "value": 12.023,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-09-01",
-          "value": 15.969,
+          "value": 16.026,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-10-01",
-          "value": 16.637,
+          "value": 16.682,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-11-01",
-          "value": 15.172,
+          "value": 15.219,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-12-01",
-          "value": 8.264,
+          "value": 8.315,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-01-01",
-          "value": -15.131,
+          "value": -15.114,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-02-01",
-          "value": 10.533,
+          "value": 10.551,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-03-01",
-          "value": 13.438,
+          "value": 13.403,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-04-01",
-          "value": 19.376,
+          "value": 19.456,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-05-01",
-          "value": 17.544,
+          "value": 17.627,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-06-01",
-          "value": 14.627,
+          "value": 14.706,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-07-01",
-          "value": 3.888,
+          "value": 3.961,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-08-01",
-          "value": 14.799,
+          "value": 14.876,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-09-01",
-          "value": 18.713,
+          "value": 18.807,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-10-01",
-          "value": 19.092,
+          "value": 19.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-11-01",
-          "value": 13.263,
+          "value": 13.37,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-12-01",
-          "value": 18.418,
+          "value": 18.496,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-01-01",
-          "value": -14.96,
+          "value": -14.971,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-02-01",
-          "value": 11.646,
+          "value": 11.639,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-03-01",
-          "value": 13.443,
+          "value": 13.416,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-04-01",
-          "value": 20.171,
+          "value": 20.196,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-05-01",
-          "value": 18.258,
+          "value": 18.267,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-06-01",
-          "value": 24.286,
+          "value": 24.273,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-07-01",
-          "value": 1.502,
+          "value": 1.376,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-08-01",
-          "value": 15.374,
+          "value": 15.254,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-09-01",
-          "value": 22.778,
+          "value": 22.654,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-10-01",
-          "value": 16.191,
+          "value": 16.062,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-11-01",
-          "value": 9.935,
+          "value": 9.806,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-12-01",
-          "value": 12.943,
+          "value": 12.805,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-01-01",
-          "value": -31.96,
+          "value": -31.67,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-02-01",
-          "value": 12.827,
+          "value": 10.618,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-03-01",
-          "value": 12.022,
+          "value": 11.05,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-04-01",
-          "value": 23.114,
+          "value": 22.933,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-05-01",
-          "value": 19.043,
+          "value": 18.713,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-06-01",
-          "value": 13.038,
+          "value": 12.712,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-07-01",
-          "value": -0.242,
+          "value": -0.473,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-08-01",
-          "value": 16.435,
+          "value": 16.057,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-09-01",
-          "value": 22.881,
+          "value": 22.132,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-10-01",
-          "value": 17.036,
+          "value": 16.378,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 8.675,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         }
       ],
@@ -26787,12 +26849,12 @@
       "data": [
         {
           "date": "2015-01-01",
-          "value": -2.956,
+          "value": -2.954,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2015-02-01",
-          "value": 6.578,
+          "value": 6.579,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26822,7 +26884,7 @@
         },
         {
           "date": "2015-08-01",
-          "value": 8.6,
+          "value": 8.599,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26837,7 +26899,7 @@
         },
         {
           "date": "2015-11-01",
-          "value": 9.183,
+          "value": 9.182,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26847,7 +26909,7 @@
         },
         {
           "date": "2016-01-01",
-          "value": -6.217,
+          "value": -6.216,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26857,22 +26919,22 @@
         },
         {
           "date": "2016-03-01",
-          "value": 4.921,
+          "value": 4.922,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-04-01",
-          "value": 12.182,
+          "value": 12.181,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-05-01",
-          "value": 7.248,
+          "value": 7.245,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-06-01",
-          "value": 4.882,
+          "value": 4.881,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26882,27 +26944,27 @@
         },
         {
           "date": "2016-08-01",
-          "value": 7.255,
+          "value": 7.251,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-09-01",
-          "value": 10.801,
+          "value": 10.797,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-10-01",
-          "value": 7.955,
+          "value": 7.954,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-11-01",
-          "value": 6.927,
+          "value": 6.924,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2016-12-01",
-          "value": 5.295,
+          "value": 5.293,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26912,47 +26974,47 @@
         },
         {
           "date": "2017-02-01",
-          "value": -0.197,
+          "value": -0.198,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-03-01",
-          "value": 2.666,
+          "value": 2.664,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-04-01",
-          "value": 12.804,
+          "value": 12.803,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-05-01",
-          "value": 7.332,
+          "value": 7.329,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-06-01",
-          "value": 6.636,
+          "value": 6.634,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-07-01",
-          "value": 0.396,
+          "value": 0.394,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-08-01",
-          "value": 5.627,
+          "value": 5.624,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-09-01",
-          "value": 10.108,
+          "value": 10.105,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2017-10-01",
-          "value": 8.196,
+          "value": 8.195,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26962,22 +27024,22 @@
         },
         {
           "date": "2017-12-01",
-          "value": 4.537,
+          "value": 4.538,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-01-01",
-          "value": -5.639,
+          "value": -5.637,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-02-01",
-          "value": 2.754,
+          "value": 2.756,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-03-01",
-          "value": 1.961,
+          "value": 1.956,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -26992,7 +27054,7 @@
         },
         {
           "date": "2018-06-01",
-          "value": 4.077,
+          "value": 4.078,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27002,12 +27064,12 @@
         },
         {
           "date": "2018-08-01",
-          "value": 6.966,
+          "value": 6.967,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2018-09-01",
-          "value": 8.856,
+          "value": 8.855,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27027,17 +27089,17 @@
         },
         {
           "date": "2019-01-01",
-          "value": -10.292,
+          "value": -10.291,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-02-01",
-          "value": 2.103,
+          "value": 2.105,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-03-01",
-          "value": -0.038,
+          "value": -0.042,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27047,17 +27109,17 @@
         },
         {
           "date": "2019-05-01",
-          "value": 4.701,
+          "value": 4.702,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-06-01",
-          "value": 6.813,
+          "value": 6.811,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-07-01",
-          "value": -1.123,
+          "value": -1.124,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27067,7 +27129,7 @@
         },
         {
           "date": "2019-09-01",
-          "value": 8.732,
+          "value": 8.731,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27077,32 +27139,32 @@
         },
         {
           "date": "2019-11-01",
-          "value": 5.486,
+          "value": 5.487,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2019-12-01",
-          "value": 6.085,
+          "value": 6.082,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-01-01",
-          "value": -8.16,
+          "value": -8.149,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-02-01",
-          "value": 1.971,
+          "value": 1.983,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-03-01",
-          "value": 6.879,
+          "value": 6.894,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2020-04-01",
-          "value": 48.983,
+          "value": 48.982,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27112,7 +27174,7 @@
         },
         {
           "date": "2020-06-01",
-          "value": 32.143,
+          "value": 32.147,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27127,7 +27189,7 @@
         },
         {
           "date": "2020-09-01",
-          "value": 27.968,
+          "value": 27.97,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27142,52 +27204,52 @@
         },
         {
           "date": "2020-12-01",
-          "value": 23.915,
+          "value": 23.917,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-01-01",
-          "value": 1.263,
+          "value": 1.265,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-02-01",
-          "value": 15.491,
+          "value": 15.494,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-03-01",
-          "value": 24.843,
+          "value": 24.839,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-04-01",
-          "value": 23.167,
+          "value": 23.168,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-05-01",
-          "value": 16.776,
+          "value": 16.777,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-06-01",
-          "value": 18.358,
+          "value": 18.36,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-07-01",
-          "value": 3.947,
+          "value": 3.946,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-08-01",
-          "value": 13.543,
+          "value": 13.542,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-09-01",
-          "value": 16.422,
+          "value": 16.419,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27197,12 +27259,12 @@
         },
         {
           "date": "2021-11-01",
-          "value": 7.009,
+          "value": 7.007,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2021-12-01",
-          "value": 9.467,
+          "value": 9.466,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27212,12 +27274,12 @@
         },
         {
           "date": "2022-02-01",
-          "value": 6.745,
+          "value": 6.741,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-03-01",
-          "value": 5.19,
+          "value": 5.193,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27227,7 +27289,7 @@
         },
         {
           "date": "2022-05-01",
-          "value": 8.459,
+          "value": 8.461,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27237,17 +27299,17 @@
         },
         {
           "date": "2022-07-01",
-          "value": 0.285,
+          "value": 0.286,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-08-01",
-          "value": 7.549,
+          "value": 7.554,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-09-01",
-          "value": 15.036,
+          "value": 15.032,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
@@ -27257,242 +27319,247 @@
         },
         {
           "date": "2022-11-01",
-          "value": 15.241,
+          "value": 15.243,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2022-12-01",
-          "value": 15.627,
+          "value": 15.625,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-01-01",
-          "value": -8.884,
+          "value": -8.882,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-02-01",
-          "value": 10.66,
+          "value": 10.662,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-03-01",
-          "value": 17.311,
+          "value": 17.312,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-04-01",
-          "value": 20.233,
+          "value": 20.352,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-05-01",
-          "value": 15.615,
+          "value": 15.742,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-06-01",
-          "value": 19.322,
+          "value": 19.438,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-07-01",
-          "value": 3.218,
+          "value": 3.274,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-08-01",
-          "value": 11.964,
+          "value": 12.023,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-09-01",
-          "value": 15.969,
+          "value": 16.026,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-10-01",
-          "value": 16.637,
+          "value": 16.682,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-11-01",
-          "value": 15.172,
+          "value": 15.219,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2023-12-01",
-          "value": 8.264,
+          "value": 8.315,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-01-01",
-          "value": -15.131,
+          "value": -15.114,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-02-01",
-          "value": 10.533,
+          "value": 10.551,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-03-01",
-          "value": 13.438,
+          "value": 13.403,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-04-01",
-          "value": 19.376,
+          "value": 19.456,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-05-01",
-          "value": 17.544,
+          "value": 17.627,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-06-01",
-          "value": 14.627,
+          "value": 14.706,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-07-01",
-          "value": 3.888,
+          "value": 3.961,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-08-01",
-          "value": 14.799,
+          "value": 14.876,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-09-01",
-          "value": 18.713,
+          "value": 18.807,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-10-01",
-          "value": 19.092,
+          "value": 19.2,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-11-01",
-          "value": 13.263,
+          "value": 13.37,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2024-12-01",
-          "value": 18.418,
+          "value": 18.496,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-01-01",
-          "value": -14.96,
+          "value": -14.971,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-02-01",
-          "value": 11.646,
+          "value": 11.639,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-03-01",
-          "value": 13.443,
+          "value": 13.416,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-04-01",
-          "value": 20.171,
+          "value": 20.196,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-05-01",
-          "value": 18.258,
+          "value": 18.267,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-06-01",
-          "value": 24.286,
+          "value": 24.273,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-07-01",
-          "value": 1.502,
+          "value": 1.376,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-08-01",
-          "value": 15.374,
+          "value": 15.254,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-09-01",
-          "value": 22.778,
+          "value": 22.654,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-10-01",
-          "value": 16.191,
+          "value": 16.062,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-11-01",
-          "value": 9.935,
+          "value": 9.806,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2025-12-01",
-          "value": 12.943,
+          "value": 12.805,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-01-01",
-          "value": -31.96,
+          "value": -31.67,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-02-01",
-          "value": 12.827,
+          "value": 10.618,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-03-01",
-          "value": 12.022,
+          "value": 11.05,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-04-01",
-          "value": 23.114,
+          "value": 22.933,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-05-01",
-          "value": 19.043,
+          "value": 18.713,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-06-01",
-          "value": 13.038,
+          "value": 12.712,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-07-01",
-          "value": -0.242,
+          "value": -0.473,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-08-01",
-          "value": 16.435,
+          "value": 16.057,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-09-01",
-          "value": 22.881,
+          "value": 22.132,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         },
         {
           "date": "2026-10-01",
-          "value": 17.036,
+          "value": 16.378,
+          "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 8.675,
           "source_url": "https://www.ons.gov.uk/file?uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110/current/publicsectorfinancessummarytablesappendixafinal.xlsx"
         }
       ],
