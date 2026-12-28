@@ -4,7 +4,7 @@
     "sector": "manufacturing",
     "requested_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/december/",
     "status_code": 200,
-    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=6cb9f1899473322b10cce78d14783f19ee339de8883e77ba50059d541d1fd7e5609f784a83ac9744b77c02bf0d40d0a99214c9dd755093a091298d8ca1d0302c2c3530cbd6ca0389212ea59074a26d31fc449dcea72019d7dfef1c47e8f09cc7c054799acd8edf1b207bbe8b5da804d09d44001aceba5868445491abc274a2f0",
+    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=ed8bba3fe899d3b6e269743b7e36da8f71904dfd26be2f2bcac3061db764466082b6c46f87d65f33a8801e1a1b9b016a130cf626b02ca2ce6e19407f7a40126eb883658dc1844dd42b06a24ea9af739ba224cf11305eb30089c6c1d18b8d738eb8bec4195224e0b201054c8c06d59601398f4766c006b697eb481697efbdd329",
     "content_type": "text/html",
     "response_bytes": 922,
     "status": "failed",
@@ -18,7 +18,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/december/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 86033,
+    "response_bytes": 86031,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM report does not identify December 2026"
@@ -94,7 +94,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/september/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 86059,
+    "response_bytes": 86061,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM report does not identify September 2026"
@@ -178,7 +178,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/june/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 87520,
+    "response_bytes": 87518,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM Services PMI value not found"
