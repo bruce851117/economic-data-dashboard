@@ -4,7 +4,7 @@
     "sector": "manufacturing",
     "requested_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/december/",
     "status_code": 200,
-    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=ed8bba3fe899d3b6e269743b7e36da8f71904dfd26be2f2bcac3061db764466082b6c46f87d65f33a8801e1a1b9b016a130cf626b02ca2ce6e19407f7a40126eb883658dc1844dd42b06a24ea9af739ba224cf11305eb30089c6c1d18b8d738eb8bec4195224e0b201054c8c06d59601398f4766c006b697eb481697efbdd329",
+    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=fd44106a7815822b6c7b5c95c62596daea5e39b5530fdbd6cdbea5e85f9a0acafb4b50f84fbabf4974ae5b82eb3fdc87c2503bd65e256a103bd45bf7b5e0fdf6f0cb8e2a052ada45fc00bad5a7f7bd52131827428eba50f5d79f419e523c603d4081864c747aa4a44217a02eb3879f4f6f8457acf9ebd0284700fe4a39f126e4",
     "content_type": "text/html",
     "response_bytes": 922,
     "status": "failed",
@@ -18,7 +18,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/december/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 86031,
+    "response_bytes": 86033,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM report does not identify December 2026"
@@ -78,7 +78,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/october/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 144368,
+    "response_bytes": 144366,
     "status": "parsed",
     "values": {
       "services_pmi": 54.5,
@@ -178,7 +178,7 @@
     "status_code": 200,
     "final_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/june/",
     "content_type": "text/html; charset=utf-8",
-    "response_bytes": 87518,
+    "response_bytes": 87520,
     "status": "failed",
     "error_type": "RuntimeError",
     "error": "ISM Services PMI value not found"
