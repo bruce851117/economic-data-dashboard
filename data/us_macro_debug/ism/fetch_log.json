@@ -4,7 +4,7 @@
     "sector": "manufacturing",
     "requested_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/december/",
     "status_code": 200,
-    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=fd44106a7815822b6c7b5c95c62596daea5e39b5530fdbd6cdbea5e85f9a0acafb4b50f84fbabf4974ae5b82eb3fdc87c2503bd65e256a103bd45bf7b5e0fdf6f0cb8e2a052ada45fc00bad5a7f7bd52131827428eba50f5d79f419e523c603d4081864c747aa4a44217a02eb3879f4f6f8457acf9ebd0284700fe4a39f126e4",
+    "final_url": "https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=f6f1b68df562c532860007662013256baf173a2f22cf7eca24d4a6d31e02bc967cf4f13726269ccbb5cdd213341297b1acf43548423578d1775b661b0316b7bf377d2c19c8a4212b0bcdb5027cdc4f3dbda38d024a10a549cd16cf9515f2898427325d0637fa9b203e5b55ce35b3f4aff90c7ddef66594e69cb3ccc6f5c78608",
     "content_type": "text/html",
     "response_bytes": 922,
     "status": "failed",
